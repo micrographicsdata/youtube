@@ -75,10 +75,13 @@
       "tier": 1,
       "video_url": "https://www.youtube.com/watch?v=bFMxtFLp7qE",
       "slideshow_url": "https://www.youtube.com/watch?v=bFMxtFLp7qE",
-      "om_status": "scheduled",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694979",
-      "om_scheduled_for": "2026-12-01T10:42 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T10:42 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=OHGN7fu3-wQ",
+      "captions": "done",
+      "unlisted": "done"
     },
     {
       "status": "done",
@@ -182,10 +185,13 @@
       "tier": 2,
       "video_url": "https://www.youtube.com/watch?v=c2-Q08t2Xq4",
       "slideshow_url": "https://www.youtube.com/watch?v=c2-Q08t2Xq4",
-      "om_status": "scheduled",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694930",
-      "om_scheduled_for": "2026-12-01T10:27 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T10:27 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=h5jRFTT6WO0",
+      "captions": "done",
+      "unlisted": "done"
     },
     {
       "status": "done",
@@ -250,16 +256,18 @@
       "slideshow_url": "https://www.youtube.com/watch?v=-ObfFxzikCQ"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "heritage-cultural-archiving",
       "article": "preserving-your-history-with-national-heritage-board-cultural-heritage-grants",
       "published": "2026-09-18",
       "tier": 3,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=vtaV2igx8sU",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694896",
-      "om_scheduled_for": "2026-12-01T10:12 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T10:12 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=vtaV2igx8sU",
+      "captions": "done"
     },
     {
       "status": "done",
@@ -381,7 +389,8 @@
       "publish_error": "",
       "om_metricool_id": "448694775",
       "om_scheduled_for": "2026-12-01T09:12 Asia/Singapore",
-      "om_video_url": "https://www.youtube.com/watch?v=Bv2iuErZ0aM"
+      "om_video_url": "https://www.youtube.com/watch?v=Bv2iuErZ0aM",
+      "captions": "done"
     },
     {
       "status": "done",
@@ -393,7 +402,8 @@
       "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448687716",
-      "om_video_url": "https://www.youtube.com/watch?v=Y9kE7-tKDXQ"
+      "om_video_url": "https://www.youtube.com/watch?v=Y9kE7-tKDXQ",
+      "captions": "done"
     },
     {
       "status": "done",
@@ -406,19 +416,22 @@
       "publish_error": "",
       "om_metricool_id": "448694804",
       "om_scheduled_for": "2026-12-01T09:27 Asia/Singapore",
-      "om_video_url": "https://www.youtube.com/watch?v=EEM-vUQbjN4"
+      "om_video_url": "https://www.youtube.com/watch?v=EEM-vUQbjN4",
+      "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "micrographics-data-blogposts",
       "article": "mcst-records-strata-act-review-digitisation",
       "published": "2026-11-16",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=SuFR6iDovLw",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694837",
-      "om_scheduled_for": "2026-12-01T09:42 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T09:42 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=SuFR6iDovLw",
+      "captions": "done"
     },
     {
       "status": "scheduled-public",
@@ -432,16 +445,18 @@
       "om_scheduled_for": "2026-12-01T11:12 Asia/Singapore"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "microfilm",
       "article": "16mm-vs-35mm-microfilm-roll-format-guide",
       "published": "2026-11-23",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=cFKgcgdh468",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694871",
-      "om_scheduled_for": "2026-12-01T09:57 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T09:57 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=cFKgcgdh468",
+      "captions": "done"
     },
     {
       "status": "scheduled-public",
@@ -477,12 +492,15 @@
       "om_scheduled_for": "2026-12-01T11:57 Asia/Singapore"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "micrographics-data-blogposts",
       "article": "pdpa-archive-access-control-secure-disposal",
       "published": "2026-11-30",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "scheduled",
+      "om_metricool_id": "448756284",
+      "om_scheduled_for": "2026-12-01T12:12 Asia/Singapore"
     }
   ]
 }
