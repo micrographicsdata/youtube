@@ -128,10 +128,13 @@
       "published": "2026-10-09",
       "tier": 1,
       "video_url": "https://www.youtube.com/watch?v=lp8jf39JL20",
-      "om_status": "scheduled",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448695015",
-      "om_scheduled_for": "2026-12-01T10:57 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T10:57 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=L9WeCBEjeK0",
+      "captions": "done",
+      "unlisted": "n/a (old upload lp8jf39JL20 was a private test, left private)"
     },
     {
       "status": "test-uploaded-private",
