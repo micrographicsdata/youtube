@@ -1,0 +1,59 @@
+1
+00:00:00,600 --> 00:00:06,060
+Computer output microfilm, or COM, writes digital images straight onto microfilm.
+
+2
+00:00:06,410 --> 00:00:11,200
+The processed film can then be read with light and magnification alone.
+
+3
+00:00:11,700 --> 00:00:23,530
+For UK and European archives, it is the preservation half of a hybrid strategy: digital files for daily access, and film that needs no file format, software or licence to read.
+
+4
+00:00:24,030 --> 00:00:26,040
+The workflow has five steps.
+
+5
+00:00:26,390 --> 00:00:29,120
+Prepare the files, often TIFF or JPEG.
+
+6
+00:00:29,470 --> 00:00:30,980
+Batch and index them.
+
+7
+00:00:31,330 --> 00:00:34,340
+Write them to film with an archive writer.
+
+8
+00:00:34,690 --> 00:00:35,910
+Process the film.
+
+9
+00:00:36,260 --> 00:00:38,850
+Then inspect it and make duplicates.
+
+10
+00:00:39,350 --> 00:00:46,620
+Image quality is covered by ISO 11928: part one for the test frames, and part two for quality criteria and control.
+
+11
+00:00:46,970 --> 00:00:50,130
+Ask suppliers to show output checked against them.
+
+12
+00:00:50,630 --> 00:00:58,700
+Before buying, check film compatibility, film width, input formats, and how processing fits the workflow.
+
+13
+00:00:59,050 --> 00:01:06,360
+The MD AW3 writes at 150 line pairs per millimetre, onto any brand of 16 or 35 millimetre film.
+
+14
+00:01:06,860 --> 00:01:09,380
+Planning a digital-to-microfilm workflow?
+
+15
+00:01:09,730 --> 00:01:12,500
+Request a quote at micrographicsdata.com.
