@@ -371,16 +371,17 @@
       "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "ecn2-process-control-strips-guide",
       "published": "2026-11-16",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=Bv2iuErZ0aM",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694775",
-      "om_scheduled_for": "2026-12-01T09:12 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T09:12 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=Bv2iuErZ0aM"
     },
     {
       "status": "done",
@@ -395,16 +396,17 @@
       "om_video_url": "https://www.youtube.com/watch?v=Y9kE7-tKDXQ"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "heritage-cultural-archiving",
       "article": "mould-heritage-collections-singapore",
       "published": "2026-11-16",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=EEM-vUQbjN4",
+      "om_status": "done",
       "publish_error": "",
       "om_metricool_id": "448694804",
-      "om_scheduled_for": "2026-12-01T09:27 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T09:27 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=EEM-vUQbjN4"
     },
     {
       "status": "scheduled-public",
@@ -419,12 +421,15 @@
       "om_scheduled_for": "2026-12-01T09:42 Asia/Singapore"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "book-document-scanners",
       "article": "book-digitisation-file-formats-tiff-jpeg2000-pdfa",
       "published": "2026-11-23",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "scheduled",
+      "om_metricool_id": "448708294",
+      "om_scheduled_for": "2026-12-01T11:12 Asia/Singapore"
     },
     {
       "status": "scheduled-public",
