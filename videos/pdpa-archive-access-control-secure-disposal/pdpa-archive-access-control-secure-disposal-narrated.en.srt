@@ -1,0 +1,47 @@
+1
+00:00:00,600 --> 00:00:09,140
+Under Singapore's PDPA, you must protect the personal data in your archive, and stop keeping it once there is no legal or business purpose.
+
+2
+00:00:09,640 --> 00:00:16,040
+Section 24, the Protection Obligation, requires reasonable security arrangements.
+
+3
+00:00:16,390 --> 00:00:25,150
+Section 25, the Retention Limitation Obligation, sets no fixed period, but rules out keeping data just in case.
+
+4
+00:00:25,650 --> 00:00:35,540
+For paper, the PDPC suggests locked cabinets, need-to-know access, a summary of what is in storage, and confidentiality terms in staff contracts.
+
+5
+00:00:35,890 --> 00:00:39,030
+A box-level index makes need-to-know workable.
+
+6
+00:00:39,530 --> 00:00:42,130
+A scanned image is still personal data.
+
+7
+00:00:42,480 --> 00:00:47,010
+Digital records let you set access by role, folder or document type.
+
+8
+00:00:47,360 --> 00:00:51,950
+If you outsource scanning, ask where images are processed and stored.
+
+9
+00:00:52,450 --> 00:00:56,400
+Filing records in a locked cabinet is not ceasing to retain them.
+
+10
+00:00:56,750 --> 00:01:02,880
+The data must become irretrievable, by destroying it, for example by shredding, or by anonymising it.
+
+11
+00:01:03,380 --> 00:01:07,770
+Scanning, storing or disposing of an archive with personal data?
+
+12
+00:01:08,120 --> 00:01:11,200
+Request a quote at micrographicsdata.com.

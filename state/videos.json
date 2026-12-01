@@ -466,12 +466,15 @@
       "om_scheduled_for": "2026-12-01T11:42 Asia/Singapore"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "microfilm",
       "article": "computer-output-microfilm-com-archives-guide",
       "published": "2026-11-30",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "scheduled",
+      "om_metricool_id": "448743352",
+      "om_scheduled_for": "2026-12-01T11:57 Asia/Singapore"
     },
     {
       "status": "pending",
