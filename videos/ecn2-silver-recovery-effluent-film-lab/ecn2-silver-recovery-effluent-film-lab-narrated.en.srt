@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:09,060
+In an ECN-2 lab, the image silver ends up in the fixer and wash water, so it has to be recovered before effluent reaches the drain.
+
+2
+00:00:09,560 --> 00:00:14,330
+The bleach turns silver into silver bromide, which the fix and wash then remove.
+
+3
+00:00:14,680 --> 00:00:20,890
+Fixers also carry thiosulphate, and may account for more than half of a lab's biochemical oxygen demand.
+
+4
+00:00:21,390 --> 00:00:24,770
+The H-24 manual describes four recovery methods.
+
+5
+00:00:25,120 --> 00:00:28,710
+Electrolytic recovery is the most common for fixer.
+
+6
+00:00:29,060 --> 00:00:32,360
+Ion exchange suits wash water and dilute fixer.
+
+7
+00:00:32,710 --> 00:00:37,710
+Steel wool cartridges add iron, and precipitation needs careful dosing.
+
+8
+00:00:38,210 --> 00:00:42,630
+Collect and regenerate bleach overflow to cut what goes to the sewer.
+
+9
+00:00:42,980 --> 00:00:48,480
+For developer, the manual gives no recycling recommendations, so plan to replenish it.
+
+10
+00:00:48,980 --> 00:00:55,810
+If you discharge effluent, you must comply with your local sewer use code, and you may need a discharge permit.
+
+11
+00:00:56,160 --> 00:01:00,720
+Squeegees, separate silver streams and rinsed filters all reduce the load.
+
+12
+00:01:01,220 --> 00:01:05,520
+Planning an ECN-2 lab with the ECN-PRO PLUS or ECN-PRO3?
+
+13
+00:01:05,870 --> 00:01:09,320
+Request a quote at micrographicsdata.com.

@@ -444,12 +444,15 @@
       "om_scheduled_for": "2026-12-01T09:57 Asia/Singapore"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "micrographics-data-blogposts",
       "article": "charity-ipc-records-retention-digitisation-singapore",
       "published": "2026-11-23",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "scheduled",
+      "om_metricool_id": "448720443",
+      "om_scheduled_for": "2026-12-01T11:27 Asia/Singapore"
     },
     {
       "status": "pending",
