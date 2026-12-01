@@ -27,7 +27,7 @@ Sources: Building and Construction Authority, Annex A: Proposed Areas of Review 
 Music: "Calm - Calm Music" by andriig (Pixabay).
 
 About Micrographics Data
-Micrographics Data Pte Ltd, established in Singapore in 1989 and GeBIZ-registered, scans and indexes strata records, large-format building plans and corporate files into searchable digital archives. Documents for scanning are collected by our own staff in our own vehicles. Request a quote; availability and delivery dates are confirmed on each quotation.
+Micrographics Data Pte Ltd, established in Singapore in 1989 and GeBIZ-registered, scans and indexes strata records, large-format building plans and corporate files into searchable digital archives. Request a quote; availability and delivery dates are confirmed on each quotation.
 Call +65 6472 7255 | sales@micrographicsdata.com | https://www.micrographicsdata.com
 115A Commonwealth Drive #02-16, Singapore 149596
 
