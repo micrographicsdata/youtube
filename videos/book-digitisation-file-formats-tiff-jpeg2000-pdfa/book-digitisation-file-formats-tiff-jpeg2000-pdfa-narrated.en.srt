@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:02,390
+TIFF, JPEG 2000 or PDF/A?
+
+2
+00:00:02,740 --> 00:00:12,860
+Keep an uncompressed TIFF or lossless JPEG 2000 file as the preservation master, and make PDF/A or compressed copies for reading and sharing.
+
+3
+00:00:13,360 --> 00:00:16,560
+A digitisation programme keeps two kinds of file.
+
+4
+00:00:16,910 --> 00:00:19,990
+The master is the best capture, kept unchanged.
+
+5
+00:00:20,340 --> 00:00:27,400
+Access copies are made from it for viewing, printing and download, so fragile volumes never need rescanning.
+
+6
+00:00:27,900 --> 00:00:34,830
+The Library of Congress lists TIFF, JPEG 2000, PNG and JPEG among its preferred still-image formats.
+
+7
+00:00:35,180 --> 00:00:42,600
+It prefers uncompressed files, at the highest bit depth available, sixteen bits per channel where possible.
+
+8
+00:00:43,100 --> 00:00:50,900
+JPEG 2000 supports lossless and lossy coding, so it can serve as a master or a compact service copy.
+
+9
+00:00:51,250 --> 00:00:59,210
+PDF/A, ISO 19005, embeds fonts and bars encryption, which makes it a sound reading copy, not a master.
+
+10
+00:00:59,710 --> 00:01:08,540
+Before you tender, write it down: master format, access format, file naming and metadata, and your target FADGI star level.
+
+11
+00:01:08,890 --> 00:01:11,910
+Then ask for sample output in each format.
+
+12
+00:01:12,410 --> 00:01:15,630
+Specifying a book scanner or a digitisation project?
+
+13
+00:01:15,980 --> 00:01:18,760
+Request a quote at micrographicsdata.com.
