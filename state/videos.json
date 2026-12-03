@@ -504,6 +504,20 @@
       "om_status": "scheduled",
       "om_metricool_id": "448756284",
       "om_scheduled_for": "2026-12-01T12:12 Asia/Singapore"
+    },
+    {
+      "status": "done",
+      "blog": "micrographics-data-blogposts",
+      "article": "evidence-act-certification-scanning-singapore",
+      "published": "2026-12-03",
+      "tier": 0,
+      "video_url": "https://www.youtube.com/watch?v=PAn8r7fn7Jo",
+      "om_status": "done",
+      "om_metricool_id": "452044398",
+      "om_scheduled_for": "2026-12-03T13:50 Asia/Singapore",
+      "note": "Replaces older video AXKh_9oqjNg on the article (description corrected 3 Dec 2026; owner has not asked to unlist it)",
+      "om_video_url": "https://www.youtube.com/watch?v=PAn8r7fn7Jo",
+      "captions": "done"
     }
   ]
 }
