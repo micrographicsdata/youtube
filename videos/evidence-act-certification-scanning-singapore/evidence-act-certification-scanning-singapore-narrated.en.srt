@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:05,720
+Do scanned records need Evidence Act certification before a Singapore court will accept them?
+
+2
+00:00:06,070 --> 00:00:07,340
+The short answer is no.
+
+3
+00:00:07,690 --> 00:00:09,890
+Here is what the law and the courts say.
+
+4
+00:00:10,390 --> 00:00:17,500
+Certification of an approved process, under section 116A(6) of the Evidence Act, is optional.
+
+5
+00:00:17,850 --> 00:00:30,860
+Without it, scanned records can still be proved: through the general presumption in section 116A(1), as primary evidence under section 64, or by copies under section 67A.
+
+6
+00:00:31,360 --> 00:00:36,530
+Singapore courts have admitted uncertified electronic records.
+
+7
+00:00:36,880 --> 00:00:40,460
+A bank's system logs in Telemedia, in 2015.
+
+8
+00:00:40,810 --> 00:00:44,150
+Ordinary emails in Super Group, in 2018.
+
+9
+00:00:44,500 --> 00:00:50,580
+And over six thousand business-software records in RMD Kwikform, in 2022.
+
+10
+00:00:51,080 --> 00:00:58,350
+Certification adds a stronger presumption: the other side must bring evidence to the contrary, not just raise doubt.
+
+11
+00:00:58,700 --> 00:01:02,270
+Neither route proves that a document's contents are true.
+
+12
+00:01:02,770 --> 00:01:04,310
+So ask three questions.
+
+13
+00:01:04,660 --> 00:01:07,470
+Is this record set likely to be contested?
+
+14
+00:01:07,820 --> 00:01:11,300
+Will the originals be destroyed soon after scanning?
+
+15
+00:01:11,650 --> 00:01:16,000
+Does a regulator, contract or tender require an approved process?
+
+16
+00:01:16,350 --> 00:01:23,040
+If all three answers are no, invest in quality control, chain of custody and secure storage instead.
+
+17
+00:01:23,540 --> 00:01:28,410
+Micrographics Data has scanned records in Singapore since 1989.
+
+18
+00:01:28,760 --> 00:01:32,320
+This is general information, not legal advice.
+
+19
+00:01:32,670 --> 00:01:36,150
+Request a quote at micrographicsdata.com.
