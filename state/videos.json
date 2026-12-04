@@ -285,12 +285,16 @@
       "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "book-document-scanners",
       "article": "book-scanner-vs-document-scanner-guide",
       "published": "2026-10-09",
       "tier": 3,
-      "video_url": null
+      "video_url": null,
+      "om_status": "scheduled",
+      "om_metricool_id": "453462690",
+      "om_scheduled_for": "2026-12-04T09:57 Asia/Singapore",
+      "note": "Made in place of research-agency-lab-notebook-digitisation (awarded project, excluded while other items pending) and film-market-growth-data-2026 (market dollar figures; held for owner)"
     },
     {
       "status": "pending",

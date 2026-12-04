@@ -22,7 +22,6 @@ Chapters:
 0:32 Sheet-fed scanners
 0:43 Benchmark quality
 1:00 Match the collection
-1:08 Request a quote
 
 Sources: Federal Agencies Digital Guidelines Initiative (FADGI), Technical Guidelines for Digitizing Cultural Heritage Materials; ISO 19264-1, Imaging systems quality analysis, as summarised in the article above.
 Music: "Calm - Calm Music" by andriig (Pixabay).
