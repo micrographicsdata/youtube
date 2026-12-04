@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:03,150
+Is any archive storage ransomware-proof?
+
+2
+00:00:03,500 --> 00:00:05,980
+Not if it stays connected to a network.
+
+3
+00:00:06,330 --> 00:00:10,660
+Ransomware actively seeks out and encrypts the backups it can reach.
+
+4
+00:00:11,160 --> 00:00:22,730
+So the US Cybersecurity and Infrastructure Security Agency recommends offline, encrypted backups of critical data, tested regularly in a recovery exercise.
+
+5
+00:00:23,230 --> 00:00:26,160
+Network and cloud backups are always online.
+
+6
+00:00:26,510 --> 00:00:32,960
+Offline tape or disk is only safe while disconnected, and needs format migration every few years.
+
+7
+00:00:33,460 --> 00:00:36,060
+Archival microfilm is offline by nature.
+
+8
+00:00:36,410 --> 00:00:42,390
+Malware cannot reach, encrypt or delete it, and it can be read with a lens and light source.
+
+9
+00:00:42,890 --> 00:00:45,940
+But microfilm preserves records, not systems.
+
+10
+00:00:46,290 --> 00:00:57,150
+Databases and applications still need offline digital backups, and the film must be made and stored to ISO standards, ideally with a duplicate at a second site.
+
+11
+00:00:57,650 --> 00:01:04,790
+A layered plan uses three copies: a working copy, a tested offline backup, and a microfilm preservation master.
+
+12
+00:01:05,290 --> 00:01:07,580
+Protecting long-term records?
+
+13
+00:01:07,930 --> 00:01:11,480
+Request a quote at micrographicsdata.com.

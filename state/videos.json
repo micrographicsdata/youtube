@@ -119,7 +119,11 @@
       "article": "pdpa-archiving-data-retention-singapore",
       "published": "2026-10-12",
       "tier": 1,
-      "video_url": "https://www.youtube.com/watch?v=JOK3Q788dI8"
+      "video_url": "https://www.youtube.com/watch?v=JOK3Q788dI8",
+      "om_status": "scheduled",
+      "om_metricool_id": "453472558",
+      "om_scheduled_for": "2026-12-04T10:27 Asia/Singapore",
+      "slideshow_url": "https://www.youtube.com/watch?v=JOK3Q788dI8"
     },
     {
       "status": "test-uploaded-private",
@@ -453,7 +457,8 @@
       "om_status": "done",
       "om_metricool_id": "448708294",
       "om_scheduled_for": "2026-12-01T11:12 Asia/Singapore",
-      "om_video_url": "https://www.youtube.com/watch?v=yQl5jnpHJOo"
+      "om_video_url": "https://www.youtube.com/watch?v=yQl5jnpHJOo",
+      "captions": "done"
     },
     {
       "status": "done",
@@ -479,40 +484,47 @@
       "om_status": "done",
       "om_metricool_id": "453437446",
       "om_scheduled_for": "2026-12-04T09:04 Asia/Singapore",
-      "om_video_url": "https://www.youtube.com/watch?v=5f1L8N-IxnM"
+      "om_video_url": "https://www.youtube.com/watch?v=5f1L8N-IxnM",
+      "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "ecn2-silver-recovery-effluent-film-lab",
       "published": "2026-11-30",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=GVIdJd-FXDU",
+      "om_status": "done",
       "om_metricool_id": "453444581",
-      "om_scheduled_for": "2026-12-04T09:12 Asia/Singapore"
+      "om_scheduled_for": "2026-12-04T09:12 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=GVIdJd-FXDU",
+      "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "microfilm",
       "article": "computer-output-microfilm-com-archives-guide",
       "published": "2026-11-30",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=6NJT4f5uv8k",
+      "om_status": "done",
       "om_metricool_id": "453444653",
-      "om_scheduled_for": "2026-12-04T09:27 Asia/Singapore"
+      "om_scheduled_for": "2026-12-04T09:27 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=6NJT4f5uv8k",
+      "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "micrographics-data-blogposts",
       "article": "pdpa-archive-access-control-secure-disposal",
       "published": "2026-11-30",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=Z5hzpAYvLjw",
+      "om_status": "done",
       "om_metricool_id": "453444700",
-      "om_scheduled_for": "2026-12-04T09:42 Asia/Singapore"
+      "om_scheduled_for": "2026-12-04T09:42 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=Z5hzpAYvLjw",
+      "captions": "done"
     },
     {
       "status": "done",

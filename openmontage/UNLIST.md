@@ -12,3 +12,4 @@ Each row's narrated replacement is already public. In YouTube Studio → Content
 | 2026-12-01 | GST InvoiceNow 2026: What Happens to Your Paper Invoices? (Singapore) | https://www.youtube.com/watch?v=bFMxtFLp7qE | Unlisted 2026-12-01 |
 | 2026-12-04 | Vinegar Syndrome: Is Your Acetate Microfilm at Risk? | https://www.youtube.com/watch?v=P7CDZH3q2Js | |
 | 2026-12-04 | PDPA Archiving Singapore: How Long Can You Keep Personal Data? | https://www.youtube.com/watch?v=JOK3Q788dI8 | |
+| 2026-12-04 | Ransomware-Proof Archival Storage: Where Offline Microfilm Fits | https://www.youtube.com/watch?v=jqJqTZ2CZOI | |
