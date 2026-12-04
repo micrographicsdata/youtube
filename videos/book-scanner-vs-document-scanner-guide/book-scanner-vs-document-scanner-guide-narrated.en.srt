@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:02,580
+Book scanner or document scanner?
+
+2
+00:00:02,930 --> 00:00:07,000
+If it has a spine you want to keep intact, it is a book scanner job.
+
+3
+00:00:07,350 --> 00:00:10,050
+If it is loose paper, use a document scanner.
+
+4
+00:00:10,550 --> 00:00:17,120
+Overhead book scanners photograph each page from above while the book rests in a V-shaped or motorised cradle.
+
+5
+00:00:17,470 --> 00:00:21,710
+The binding is never forced flat, and software corrects the page curve.
+
+6
+00:00:22,210 --> 00:00:25,500
+Flatbed scanners press a single sheet against glass.
+
+7
+00:00:25,850 --> 00:00:32,680
+They suit loose sheets, photographs, maps and ID documents, but repeated flattening stresses a book's spine.
+
+8
+00:00:33,180 --> 00:00:39,450
+Sheet-fed production scanners pull unbound pages through rollers at high speed, often scanning both sides.
+
+9
+00:00:39,800 --> 00:00:43,530
+They cannot take bound material, but they are built for volume.
+
+10
+00:00:44,030 --> 00:00:51,150
+Resolution alone is not enough, so benchmark against FADGI star ratings or ISO 19264.
+
+11
+00:00:51,500 --> 00:00:59,870
+Most projects scan text at 300 to 400 dpi, and maps, photographs or fine detail at 600 to 1,200 dpi.
+
+12
+00:01:00,370 --> 00:01:07,780
+Many institutions need more than one category: a cradle scanner for special collections, and a production scanner for unbound files.
+
+13
+00:01:08,280 --> 00:01:10,700
+Choosing scanners for your collection?
+
+14
+00:01:11,050 --> 00:01:13,920
+Request a quote at micrographicsdata.com.

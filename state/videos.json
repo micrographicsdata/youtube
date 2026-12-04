@@ -437,15 +437,16 @@
       "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "book-document-scanners",
       "article": "book-digitisation-file-formats-tiff-jpeg2000-pdfa",
       "published": "2026-11-23",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=yQl5jnpHJOo",
+      "om_status": "done",
       "om_metricool_id": "448708294",
-      "om_scheduled_for": "2026-12-01T11:12 Asia/Singapore"
+      "om_scheduled_for": "2026-12-01T11:12 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=yQl5jnpHJOo"
     },
     {
       "status": "done",
@@ -462,15 +463,16 @@
       "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "micrographics-data-blogposts",
       "article": "charity-ipc-records-retention-digitisation-singapore",
       "published": "2026-11-23",
       "tier": 0,
-      "video_url": null,
-      "om_status": "scheduled",
-      "om_metricool_id": "448720443",
-      "om_scheduled_for": "2026-12-01T11:27 Asia/Singapore"
+      "video_url": "https://www.youtube.com/watch?v=5f1L8N-IxnM",
+      "om_status": "done",
+      "om_metricool_id": "453437446",
+      "om_scheduled_for": "2026-12-04T09:04 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=5f1L8N-IxnM"
     },
     {
       "status": "scheduled-public",
@@ -480,8 +482,8 @@
       "tier": 0,
       "video_url": null,
       "om_status": "scheduled",
-      "om_metricool_id": "448731582",
-      "om_scheduled_for": "2026-12-01T11:42 Asia/Singapore"
+      "om_metricool_id": "453444581",
+      "om_scheduled_for": "2026-12-04T09:12 Asia/Singapore"
     },
     {
       "status": "scheduled-public",
@@ -491,8 +493,8 @@
       "tier": 0,
       "video_url": null,
       "om_status": "scheduled",
-      "om_metricool_id": "448743352",
-      "om_scheduled_for": "2026-12-01T11:57 Asia/Singapore"
+      "om_metricool_id": "453444653",
+      "om_scheduled_for": "2026-12-04T09:27 Asia/Singapore"
     },
     {
       "status": "scheduled-public",
@@ -502,8 +504,8 @@
       "tier": 0,
       "video_url": null,
       "om_status": "scheduled",
-      "om_metricool_id": "448756284",
-      "om_scheduled_for": "2026-12-01T12:12 Asia/Singapore"
+      "om_metricool_id": "453444700",
+      "om_scheduled_for": "2026-12-04T09:42 Asia/Singapore"
     },
     {
       "status": "done",
