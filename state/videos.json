@@ -146,7 +146,11 @@
       "article": "ransomware-proof-archival-storage",
       "published": "2026-10-12",
       "tier": 2,
-      "video_url": "https://www.youtube.com/watch?v=jqJqTZ2CZOI"
+      "video_url": "https://www.youtube.com/watch?v=jqJqTZ2CZOI",
+      "om_status": "scheduled",
+      "om_metricool_id": "453484013",
+      "om_scheduled_for": "2026-12-04T10:42 Asia/Singapore",
+      "slideshow_url": "https://www.youtube.com/watch?v=jqJqTZ2CZOI"
     },
     {
       "status": "done",
@@ -292,16 +296,18 @@
       "captions": "done"
     },
     {
-      "status": "scheduled-public",
+      "status": "done",
       "blog": "book-document-scanners",
       "article": "book-scanner-vs-document-scanner-guide",
       "published": "2026-10-09",
       "tier": 3,
-      "video_url": null,
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=CBFHMJ1gx9I",
+      "om_status": "done",
       "om_metricool_id": "453462690",
       "om_scheduled_for": "2026-12-04T09:57 Asia/Singapore",
-      "note": "Made in place of research-agency-lab-notebook-digitisation (awarded project, excluded while other items pending) and film-market-growth-data-2026 (market dollar figures; held for owner)"
+      "note": "Made in place of research-agency-lab-notebook-digitisation (awarded project, excluded while other items pending) and film-market-growth-data-2026 (market dollar figures; held for owner)",
+      "om_video_url": "https://www.youtube.com/watch?v=CBFHMJ1gx9I",
+      "captions": "done"
     },
     {
       "status": "pending",
