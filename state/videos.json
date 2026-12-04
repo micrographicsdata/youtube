@@ -160,7 +160,10 @@
       "published": "2026-10-10",
       "tier": 2,
       "video_url": "https://www.youtube.com/watch?v=P7CDZH3q2Js",
-      "slideshow_url": "https://www.youtube.com/watch?v=P7CDZH3q2Js"
+      "slideshow_url": "https://www.youtube.com/watch?v=P7CDZH3q2Js",
+      "om_status": "scheduled",
+      "om_metricool_id": "453464020",
+      "om_scheduled_for": "2026-12-04T10:12 Asia/Singapore"
     },
     {
       "status": "skipped",

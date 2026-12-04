@@ -10,3 +10,5 @@ Each row's narrated replacement is already public. In YouTube Studio → Content
 | 2026-11-13 | COM Systems: How Digital Files Become Archival Film | https://www.youtube.com/watch?v=mxp8fM3l_zY | Unlisted 2026-11-17 |
 | 2026-12-01 | Why National Archives Still Use Microfilm Masters | https://www.youtube.com/watch?v=c2-Q08t2Xq4 | Unlisted 2026-12-01 |
 | 2026-12-01 | GST InvoiceNow 2026: What Happens to Your Paper Invoices? (Singapore) | https://www.youtube.com/watch?v=bFMxtFLp7qE | Unlisted 2026-12-01 |
+| 2026-12-04 | Vinegar Syndrome: Is Your Acetate Microfilm at Risk? | https://www.youtube.com/watch?v=P7CDZH3q2Js | |
+| 2026-12-04 | PDPA Archiving Singapore: How Long Can You Keep Personal Data? | https://www.youtube.com/watch?v=JOK3Q788dI8 | |

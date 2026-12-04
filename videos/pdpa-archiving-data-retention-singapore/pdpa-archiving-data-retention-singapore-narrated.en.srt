@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:04,070
+How long can you keep personal data under Singapore's PDPA?
+
+2
+00:00:04,420 --> 00:00:05,900
+There is no fixed period.
+
+3
+00:00:06,250 --> 00:00:11,780
+You may keep it only while the purpose is still served, or a legal or business reason remains.
+
+4
+00:00:12,280 --> 00:00:16,230
+After that, it must be destroyed, returned, or anonymised.
+
+5
+00:00:16,580 --> 00:00:22,910
+Keeping data just in case is not allowed, and the PDPC recommends a written retention policy.
+
+6
+00:00:23,410 --> 00:00:25,440
+Archiving does not end retention.
+
+7
+00:00:25,790 --> 00:00:32,660
+Records in a locked cabinet, a warehouse or a restricted folder are still retained, and must still be protected.
+
+8
+00:00:33,160 --> 00:00:45,540
+To build a PDPA-aligned archive, classify records, set a retention period and reason for each class, restrict and log access, then schedule and record disposal.
+
+9
+00:00:46,040 --> 00:00:52,770
+A scanned image is still personal data, and it inherits the retention period of the paper it replaces.
+
+10
+00:00:53,270 --> 00:00:56,220
+Microfilm suits records with a long legal basis.
+
+11
+00:00:56,570 --> 00:01:02,780
+Since frames cannot be deleted from a roll, put records with the same disposal date on the same roll.
+
+12
+00:01:03,280 --> 00:01:05,470
+Planning a retention-ready archive?
+
+13
+00:01:05,820 --> 00:01:08,640
+Request a quote at micrographicsdata.com.
