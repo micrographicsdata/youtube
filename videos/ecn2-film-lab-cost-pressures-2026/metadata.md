@@ -36,7 +36,7 @@ Call +65 6472 7255 | sales@micrographicsdata.com | https://www.micrographicsdata
 
 ## Tags (paste as comma-separated)
 
-ECN-2 film processing, ECN-2 processing cost, silver price film, film lab costs 2026, ECN-2 chemistry supply, Kodak Z-119, remjet-free film processor, ECN-PRO3, ECN-PRO, motion picture film processor
+ECN-2 film processing, ECN-2 processing cost, silver price film, film lab costs 2026, ECN-2 chemistry supply, Kodak Z-119, remjet-free film processor, ECN-PRO3, ECN-PRO PLUS, motion picture film processor
 
 ## Pinned comment
 

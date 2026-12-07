@@ -87,3 +87,29 @@ captions published and old slideshows unlisted by step G, failures, counts left 
 
 If Shopify or Metricool is unavailable, or a render keeps failing after two fixes, say so plainly and stop rather than guessing.
 Never fall back to the old silent slideshow script (`tools/make_video.py` is retired).
+
+## One-off videos: getting a public link for a local file (Shopify Files → Metricool)
+
+Use this when a finished video (or thumbnail) exists only as a file on this PC and Metricool needs a public URL, for example
+videos made in the weekly-content project chat. That cloud chat cannot upload files (its network blocks it), so it hands the
+job to Claude Code on this PC with a task note; do the whole thing here. First proven 7 Dec 2026 (Post-Quantum Archives videos).
+
+1. **Find and check the files** (usually `~/Downloads`, or the OneDrive `Download - onedrive` folder). Check size, resolution and
+   length with `ffprobe`. If the note lists sizes and they differ, ask Kelvin before uploading (a re-download can add a few KB).
+2. **Stage the uploads**: Shopify `graphql_mutation` `stagedUploadsCreate`, one input per file:
+   video `{filename, mimeType:"video/mp4", resource:VIDEO, fileSize:"<exact bytes>", httpMethod:POST}`,
+   image `{filename, mimeType:"image/png", resource:IMAGE, httpMethod:POST}`. Use lowercase hyphenated filenames.
+3. **Send the bytes** from Git Bash with curl: every returned parameter as `--form-string "name=value"` in the order given, then
+   `-F "file=@<path>"` last. Expect 204 (videos) / 201 (images). The signed policy expires in ~1 hour.
+4. **Register them**: `fileCreate` with each `resourceUrl` as `originalSource`, `contentType` VIDEO or IMAGE, and an alt text.
+5. **Wait for READY** (images ~instantly, videos a few minutes): `graphql_query`
+   `nodes(ids:[...]) { ... on Video { fileStatus sources { url mimeType width height } } ... on MediaImage { fileStatus image { url } } }`.
+   Use the `video/mp4` source with the full resolution. Re-check with a background wait, never `sleep` loops in the foreground.
+6. **Prove it is public**: `curl -sI <url>` must return `HTTP 200` with no sign-in.
+7. **Schedule in Metricool** (blogId 6847926, Asia/Singapore): `getBestTimeToPostByNetwork` per network over the next 7 days,
+   pick the top slot at least 2 hours ahead, then `createScheduledPost` with `media:[<mp4 url>]`, `autoPublish:true`, `draft:false`,
+   and the note's exact text. YouTube: `videoThumbnailUrl` = PNG URL (if `VIDEO_THUMBNAIL_NOT_APPLICABLE`, drop it and set the
+   thumbnail in Studio yourself via Chrome). TikTok: if the provider is rejected, TikTok is not connected; do not substitute a network.
+8. **Verify** with `getScheduledPosts` (network, time, media, text, `plannerUrl`), then log one line per post in the weekly-content
+   change log `C:\Users\User\OneDrive - Micrographics Data Pte Ltd\Download - onedrive\pipeline-change-log-2026-11.md`.
+Only the uploaded files are a store change: never touch products, pages, posts, themes or redirects for this.

@@ -25,13 +25,14 @@ Version 1, approved by Kelvin on 2 Nov 2026. These rules override any skill, tem
 - Never present PSG, EDG or MRA as current. Never say scanning is "pre-approved", and never state a grant percentage or amount.
 - KRYSTAL DMS is retired. Report any mention of it. DocuWare is an active partner brand.
 - ECN-PRO3 replaced ECN-PRO2. Point every PRO2 mention or link to ECN-PRO3. The PRO2 product is a draft and its page is a 404.
+- ECN-PRO PLUS replaced ECN-PRO on 20 Nov 2026 (same remjet ECN-2 machine, upgraded). Always say "ECN-PRO PLUS" in narration, captions, titles, descriptions and tags; never plain "ECN-PRO". Link /products/ecn-pro-plus-ecn2-remjet-film-processor. Give dwell time only as 30 s to 4 min.
 - micrographicsdataonline.com is retired. Use www.micrographicsdata.com, and use relative links inside Shopify.
 
 ## 5. Who makes what
-- **Made by Micrographics Data:** the MD AW3 Digital Archive Writer and all processors (ECN-PRO, ECN-PRO3, Smart MD PRO5, MD PRO3).
+- **Made by Micrographics Data:** the MD AW3 Digital Archive Writer and all processors (ECN-PRO PLUS, ECN-PRO3, Smart MD PRO5, MD PRO3).
 - **MD brand only (never call MD the manufacturer):** MD film (MGD33, 16MGD-HR, 35MGD-HR), chemistry (MD18c, MF18c), the rewinder and the MRC001 cabinet.
 - **Resold items** (conservation tissue, hygrometers, archival and mounting boards, etc.) carry the brand "Micrographics Data". Never name or hint at the real maker. This is deliberate, so buyers can't source direct.
-- **Distributed by MD:** Therefore, Qi by Keepthinking, DocuWare, ARC and AI document-workflow solutions.
+- **Distributed by MD:** Qi by Keepthinking, DocuWare, ARC and AI document-workflow solutions.
 - **Storage and certified destruction:** say "arranged and managed by Micrographics Data". Never mention partners or third parties. Never say "our facility" or "we do not sub-contract". Don't describe facility features that haven't been confirmed.
 
 ## 6. Confirmed facts (safe to use)

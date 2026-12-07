@@ -11,7 +11,7 @@ VERITA 200D and ECN-2: Why Film Labs Need Processing Capacity
 
 VERITA 200D, a new motion picture colour negative stock launched in April 2026, runs through ECN-2, another reason film labs need dedicated ECN-2 capacity.
 
-This video covers what VERITA 200D is (200-speed, daylight-balanced, launched in 65 mm, 35 mm and 16 mm), why it is processed in ECN-2 rather than C-41, why a widening stock catalogue signals growing processing volume, and how the ECN-PRO and ECN-PRO3 processors, made by Micrographics Data, fit 16 mm and 35 mm ECN-2 work.
+This video covers what VERITA 200D is (200-speed, daylight-balanced, launched in 65 mm, 35 mm and 16 mm), why it is processed in ECN-2 rather than C-41, why a widening stock catalogue signals growing processing volume, and how the ECN-PRO PLUS and ECN-PRO3 processors, made by Micrographics Data, fit 16 mm and 35 mm ECN-2 work.
 
 Read the full article: https://www.micrographicsdata.com/blogs/kodak-motion-film-ecn2-processor/kodak-verita-200d-ecn2-processor-2026
 
@@ -20,7 +20,7 @@ Chapters:
 0:13 What VERITA 200D is
 0:28 ECN-2, not C-41
 0:40 A capacity signal
-0:51 ECN-PRO and ECN-PRO3
+0:51 ECN-PRO PLUS and ECN-PRO3
 
 Source: Kodak motion picture film, VERITA 200D announcement (April 2026), as summarised in the article above.
 Music: "Calm Cinematic" by VelarioMusic (Pixabay).
@@ -34,7 +34,7 @@ Call +65 6472 7255 | sales@micrographicsdata.com | https://www.micrographicsdata
 
 ## Tags (paste as comma-separated)
 
-VERITA 200D, ECN-2 processing, ECN-2 processor, motion picture film processor, colour negative motion picture film, VISION3, ECN-2 vs C-41, film lab equipment, ECN-PRO, ECN-PRO3, 16mm 35mm film processing
+VERITA 200D, ECN-2 processing, ECN-2 processor, motion picture film processor, colour negative motion picture film, VISION3, ECN-2 vs C-41, film lab equipment, ECN-PRO PLUS, ECN-PRO3, 16mm 35mm film processing
 
 ## Upload settings
 
