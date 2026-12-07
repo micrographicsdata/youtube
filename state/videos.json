@@ -119,11 +119,14 @@
       "article": "pdpa-archiving-data-retention-singapore",
       "published": "2026-10-12",
       "tier": 1,
-      "video_url": "https://www.youtube.com/watch?v=JOK3Q788dI8",
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=wpGEmlt9_No",
+      "om_status": "done",
       "om_metricool_id": "453472558",
       "om_scheduled_for": "2026-12-04T10:27 Asia/Singapore",
-      "slideshow_url": "https://www.youtube.com/watch?v=JOK3Q788dI8"
+      "slideshow_url": "https://www.youtube.com/watch?v=JOK3Q788dI8",
+      "om_video_url": "https://www.youtube.com/watch?v=wpGEmlt9_No",
+      "captions": "done",
+      "unlisted": "done"
     },
     {
       "status": "test-uploaded-private",
@@ -146,11 +149,14 @@
       "article": "ransomware-proof-archival-storage",
       "published": "2026-10-12",
       "tier": 2,
-      "video_url": "https://www.youtube.com/watch?v=jqJqTZ2CZOI",
-      "om_status": "scheduled",
+      "video_url": "https://www.youtube.com/watch?v=ubWpMdlImmY",
+      "om_status": "done",
       "om_metricool_id": "453484013",
       "om_scheduled_for": "2026-12-04T10:42 Asia/Singapore",
-      "slideshow_url": "https://www.youtube.com/watch?v=jqJqTZ2CZOI"
+      "slideshow_url": "https://www.youtube.com/watch?v=jqJqTZ2CZOI",
+      "om_video_url": "https://www.youtube.com/watch?v=ubWpMdlImmY",
+      "captions": "done",
+      "unlisted": "done"
     },
     {
       "status": "done",
@@ -167,11 +173,14 @@
       "article": "vinegar-syndrome-acetate-microfilm-risk",
       "published": "2026-10-10",
       "tier": 2,
-      "video_url": "https://www.youtube.com/watch?v=P7CDZH3q2Js",
+      "video_url": "https://www.youtube.com/watch?v=HFO1gfAhtSE",
       "slideshow_url": "https://www.youtube.com/watch?v=P7CDZH3q2Js",
-      "om_status": "scheduled",
+      "om_status": "done",
       "om_metricool_id": "453464020",
-      "om_scheduled_for": "2026-12-04T10:12 Asia/Singapore"
+      "om_scheduled_for": "2026-12-04T10:12 Asia/Singapore",
+      "om_video_url": "https://www.youtube.com/watch?v=HFO1gfAhtSE",
+      "captions": "done",
+      "unlisted": "done"
     },
     {
       "status": "skipped",
