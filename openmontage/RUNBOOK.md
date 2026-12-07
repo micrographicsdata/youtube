@@ -102,9 +102,11 @@ job to Claude Code on this PC with a task note; do the whole thing here. First p
 3. **Send the bytes** from Git Bash with curl: every returned parameter as `--form-string "name=value"` in the order given, then
    `-F "file=@<path>"` last. Expect 204 (videos) / 201 (images). The signed policy expires in ~1 hour.
 4. **Register them**: `fileCreate` with each `resourceUrl` as `originalSource`, `contentType` VIDEO or IMAGE, and an alt text.
-5. **Wait for READY** (images ~instantly, videos a few minutes): `graphql_query`
-   `nodes(ids:[...]) { ... on Video { fileStatus sources { url mimeType width height } } ... on MediaImage { fileStatus image { url } } }`.
-   Use the `video/mp4` source with the full resolution. Re-check with a background wait, never `sleep` loops in the foreground.
+5. **Get the links**: `graphql_query`
+   `nodes(ids:[...]) { ... on Video { fileStatus originalSource { url width height fileSize } } ... on MediaImage { fileStatus image { url } } }`.
+   For videos use `originalSource.url` (`cdn.shopify.com/videos/c/o/v/<key>.mp4`): the untouched file, at full resolution. If it is still
+   null while PROCESSING, the same address (key from the staged upload) already serves the file. Do not use `sources`: those are
+   downscaled (a 1080×1920 upload became 606×1080).
 6. **Prove it is public**: `curl -sI <url>` must return `HTTP 200` with no sign-in.
 7. **Schedule in Metricool** (blogId 6847926, Asia/Singapore): `getBestTimeToPostByNetwork` per network over the next 7 days,
    pick the top slot at least 2 hours ahead, then `createScheduledPost` with `media:[<mp4 url>]`, `autoPublish:true`, `draft:false`,
