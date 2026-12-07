@@ -115,3 +115,18 @@ job to Claude Code on this PC with a task note; do the whole thing here. First p
 8. **Verify** with `getScheduledPosts` (network, time, media, text, `plannerUrl`), then log one line per post in the weekly-content
    change log `C:\Users\User\OneDrive - Micrographics Data Pte Ltd\Download - onedrive\pipeline-change-log-2026-11.md`.
 Only the uploaded files are a store change: never touch products, pages, posts, themes or redirects for this.
+
+## TikTok safe zone (check before every TikTok upload)
+
+Kelvin flagged this on 2 Dec and again on 7 Dec 2026: TikTok's own overlay hid the burnt-in captions and the end-card branding.
+On a 1080×1920 video, TikTok covers the bottom from about **y 1450** (long description) or y 1590 (short), and the like/comment/share
+column covers **x > 920** from y 850 to 1700. Captions, CTA, URL and branding must sit above y 1450 and left of x 900.
+For an OpenMontage vertical render, put the caption block's top at about y 1050 (margins 90 left, 190 right).
+
+1. **Check.** Grab 3 frames (one caption scene, one mid, the end card) and draw both zones:
+   `ffmpeg -i in.mp4 -vf "select='eq(n\,180)+eq(n\,600)+eq(n\,N_END)',drawbox=y=1450:w=iw:h=ih-1450:color=red@0.35:t=fill,drawbox=x=920:y=850:w=160:h=850:color=red@0.35:t=fill,scale=360:-1,tile=3x1" -frames:v 1 check.png`
+   and look at it. Nothing branded or captioned may be inside the red.
+2. **Fix without the source project** (plain dark background only). Shrink to 82% and shift up-left; the border takes its colour from the
+   frame's own corner, so it fades with the video:
+   `ffmpeg -i in.mp4 -filter_complex "[0:v]split=2[a][b];[a]crop=8:8:8:1820,scale=1080:1920:flags=neighbor[bg];[b]scale=886:-2:flags=lanczos[fg];[bg][fg]overlay=60:40,format=yuv420p[v]" -map "[v]" -map 0:a -c:v libx264 -crf 18 -preset slow -c:a copy -movflags +faststart out.mp4`
+   This moved the Post-Quantum captions from y 1395–1560 to y 1183–1319. Re-check with step 1. If the source project is available, re-render instead.
