@@ -556,34 +556,40 @@
       "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "book-document-scanners",
       "article": "large-format-scanning-equipment-vs-service-singapore",
       "published": "2026-12-07",
       "tier": 0,
       "video_url": null,
-      "om_status": "rendered",
+      "om_status": "done",
       "metricool_id": "458830253",
       "scheduled_for": null,
-      "metricool_error": "2026-12-08 post 458830253: Metricool account limit"
+      "metricool_error": "2026-12-08 post 458830253: Metricool account limit",
+      "om_video_url": "https://www.youtube.com/watch?v=Ywh4apZoaz4",
+      "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "heritage-cultural-archiving",
       "article": "newspaper-digitisation-microfilm-singapore",
       "published": "2026-12-07",
       "tier": 0,
       "video_url": null,
-      "om_status": "rendered"
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=OQHhCHj6Z1Y",
+      "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "micrographics-data-blogposts",
       "article": "ransomware-resilient-records-offline-copy-singapore",
       "published": "2026-12-07",
       "tier": 0,
       "video_url": null,
-      "om_status": "rendered"
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=axnwK3-Q75c",
+      "captions": "done"
     },
     {
       "status": "covered",
