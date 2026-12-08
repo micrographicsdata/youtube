@@ -1,0 +1,47 @@
+1
+00:00:00,600 --> 00:00:04,060
+How do libraries make decades of newspapers searchable?
+
+2
+00:00:04,410 --> 00:00:11,200
+Usually by scanning the microfilm, not the brittle newsprint, and keeping the film as the preservation copy.
+
+3
+00:00:11,700 --> 00:00:22,770
+Singapore's National Library Board launched NewspaperSG in 2010, digitised from microfilm to Library of Congress specifications, down to individual articles.
+
+4
+00:00:23,270 --> 00:00:29,820
+The workflow starts by surveying each reel and scanning a duplicate, keeping the camera master untouched.
+
+5
+00:00:30,170 --> 00:00:37,850
+Library of Congress guidelines call for greyscale at three hundred to four hundred dpi, saved as uncompressed TIFF masters.
+
+6
+00:00:38,350 --> 00:00:42,090
+Frames are split into pages, straightened and run through OCR.
+
+7
+00:00:42,440 --> 00:00:46,240
+Article zoning, done by hand, lets readers open a single story.
+
+8
+00:00:46,590 --> 00:00:50,930
+Search quality depends on the condition of the paper when it was filmed.
+
+9
+00:00:51,430 --> 00:00:56,050
+Digitisation improves access; it does not replace the film.
+
+10
+00:00:56,400 --> 00:01:05,410
+Micrographics Data micropublishes SPH newspapers on thirty-five millimetre microfilm, in four languages, from 1845.
+
+11
+00:01:05,910 --> 00:01:07,840
+Digitising newspaper reels?
+
+12
+00:01:08,190 --> 00:01:11,400
+Request a quote at micrographicsdata.com.

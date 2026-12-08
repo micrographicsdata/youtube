@@ -1,0 +1,47 @@
+1
+00:00:00,600 --> 00:00:09,060
+Singapore's Cyber Security Agency advises organisations to keep a backup and recovery plan, and to perform offline backups regularly.
+
+2
+00:00:09,410 --> 00:00:13,290
+For vital records, microfilm is one practical way to do that.
+
+3
+00:00:13,790 --> 00:00:22,000
+The Counter Ransomware Task Force, in November 2022, called for a robust offline backup system and a restoration plan.
+
+4
+00:00:22,350 --> 00:00:25,900
+The Government strongly discourages paying ransoms.
+
+5
+00:00:26,400 --> 00:00:30,260
+A backup that stays connected can be reached by the same intrusion.
+
+6
+00:00:30,610 --> 00:00:34,410
+Records also need a copy that cannot be quietly edited or deleted.
+
+7
+00:00:34,910 --> 00:00:41,580
+Scan and index records for daily use, then write the images to LE-500 microfilm, stored offline.
+
+8
+00:00:41,930 --> 00:00:47,410
+It is read with a lens and light, and can be re-scanned to rebuild the archive.
+
+9
+00:00:47,910 --> 00:00:55,670
+Film only the short list: registers and minutes, contracts and title deeds, as-built drawings, and long-retention files.
+
+10
+00:00:56,020 --> 00:01:01,190
+Then write down where the film is, who retrieves it, and keep the index with it.
+
+11
+00:01:01,690 --> 00:01:04,780
+Planning an offline copy of your vital records?
+
+12
+00:01:05,130 --> 00:01:08,080
+Request a quote at micrographicsdata.com.

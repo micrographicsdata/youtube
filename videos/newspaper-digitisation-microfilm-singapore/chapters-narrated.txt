@@ -1,0 +1,5 @@
+0:00 Why start from microfilm
+0:11 The NewspaperSG example
+0:23 Scan the film
+0:38 OCR and article zoning
+0:51 Keep the film
