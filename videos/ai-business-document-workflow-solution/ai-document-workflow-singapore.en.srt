@@ -1,0 +1,103 @@
+1
+00:00:00,400 --> 00:00:01,915
+Your records are scanned.
+
+2
+00:00:02,267 --> 00:00:05,616
+So why is your finance team still re-keying invoice totals?
+
+3
+00:00:07,067 --> 00:00:12,251
+Across Singapore, many scanning projects end with searchable PDFs in a shared drive.
+
+4
+00:00:12,600 --> 00:00:18,275
+Staff still chase approvals by email, and track HR document expiry dates in spreadsheets.
+
+5
+00:00:18,633 --> 00:00:20,724
+Scanned is not the same as connected.
+
+6
+00:00:22,167 --> 00:00:24,897
+Meanwhile, AI is moving into everyday work.
+
+7
+00:00:25,233 --> 00:00:36,476
+IMDA reports that AI use among Singapore SMEs rose from 14.5 per cent in 2024, to 23.4 per cent in 2025.
+
+8
+00:00:36,833 --> 00:00:40,588
+Among larger enterprises, it reached 70.4 per cent.
+
+9
+00:00:40,933 --> 00:00:50,853
+And from April 2028 to April 2031, IRAS will bring every GST-registered business onto InvoiceNow, phased by turnover.
+
+10
+00:00:52,300 --> 00:00:56,631
+Micrographics Data's AI document workflow solution closes that gap.
+
+11
+00:00:56,967 --> 00:01:01,084
+A document arrives: scanned paper, an email attachment, or an upload.
+
+12
+00:01:01,433 --> 00:01:06,553
+AI reads and classifies it, picking out the type, supplier or employee, dates and amounts.
+
+13
+00:01:06,900 --> 00:01:10,292
+It is checked and approved by your rules, with exceptions flagged.
+
+14
+00:01:10,633 --> 00:01:14,217
+It is posted to your accounting, ERP or HR system.
+
+15
+00:01:14,567 --> 00:01:17,959
+And it is retained, with an access log and a full audit trail.
+
+16
+00:01:19,400 --> 00:01:21,555
+Start with the documents you already hold.
+
+17
+00:01:21,900 --> 00:01:27,703
+In finance: invoice capture, purchase order matching, and approval routing by amount and cost centre.
+
+18
+00:01:28,067 --> 00:01:33,037
+In HR: onboarding checks, digital forms, and contract and pass expiry alerts.
+
+19
+00:01:33,400 --> 00:01:38,477
+In compliance: retention schedules by document type, and reports when an auditor asks.
+
+20
+00:01:39,933 --> 00:01:41,469
+Governance is built in.
+
+21
+00:01:41,833 --> 00:01:47,295
+Low-confidence results go to a person for review. Access and approval rights are role-based.
+
+22
+00:01:47,633 --> 00:01:53,287
+Hosting location and PDPA terms are agreed in writing before any document is processed.
+
+23
+00:01:54,733 --> 00:02:02,627
+Work in four phases, each one useful on its own: digitise, capture and classify, automate the workflow, then integrate and report.
+
+24
+00:02:02,967 --> 00:02:11,841
+Each phase is scoped separately, which suits an application under Enterprise Singapore's EDGE grant. Eligibility and approval rest with Enterprise Singapore.
+
+25
+00:02:13,300 --> 00:02:19,935
+Micrographics Data is a GeBIZ-registered Singapore company, founded in 1989.
+
+26
+00:02:20,300 --> 00:02:26,359
+Tell us which process still runs on paper or email, and request a quote at micrographicsdata.com.
