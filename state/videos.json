@@ -641,7 +641,9 @@
       "article": "ecn-2-film-lab-equipment-checklist",
       "published": "2026-12-09",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "rendered",
+      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)"
     },
     {
       "status": "pending",
@@ -657,7 +659,8 @@
       "article": "kodak-returns-microfilm-hybrid-archives",
       "published": "2026-12-10",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "note": "2026-12-11 run: not built. Topic centres on a film maker (owner rule: no maker or competitor names), and a separate video of this article from the weekly-content pipeline is already in Metricool (post 461088306, failed: account limit). Needs Kelvin's decision."
     }
   ]
 }
