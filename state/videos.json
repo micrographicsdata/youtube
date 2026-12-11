@@ -602,6 +602,54 @@
       "om_video_url": "https://www.youtube.com/watch?v=q2zCsV10v10",
       "captions": "n/a",
       "note": "Made in weekly-content project; uploaded directly in Studio 7 Dec 2026"
+    },
+    {
+      "status": "pending",
+      "blog": "microfilm",
+      "article": "ransomware-archives-hybrid-microfilm-backup",
+      "published": "2026-12-08",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "kodak-motion-film-ecn2-processor",
+      "article": "ecn-2-vs-c-41-film-processing",
+      "published": "2026-12-09",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "kodak-motion-film-ecn2-processor",
+      "article": "remjet-removal-ecn-2-film",
+      "published": "2026-12-09",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "kodak-motion-film-ecn2-processor",
+      "article": "ecn-2-film-lab-equipment-checklist",
+      "published": "2026-12-09",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "kodak-motion-film-ecn2-processor",
+      "article": "ecn-2-processor-quotation-request",
+      "published": "2026-12-09",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "microfilm",
+      "article": "kodak-returns-microfilm-hybrid-archives",
+      "published": "2026-12-10",
+      "tier": 0,
+      "video_url": null
     }
   ]
 }

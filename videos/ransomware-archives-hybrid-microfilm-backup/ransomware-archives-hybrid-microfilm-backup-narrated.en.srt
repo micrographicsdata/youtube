@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:04,520
+No archive can rely only on systems an attacker can reach.
+
+2
+00:00:04,870 --> 00:00:11,030
+The answer is a hybrid: digital for access, and microfilm as the offline preservation copy.
+
+3
+00:00:11,530 --> 00:00:19,620
+On 24 November 2026, a cyber attack took down the production servers of the Otago Daily Times publisher in New Zealand.
+
+4
+00:00:19,970 --> 00:00:24,730
+Staff laid out every page by hand, and customer records were accessed.
+
+5
+00:00:25,080 --> 00:00:28,820
+The publisher has not reported any loss of its archive.
+
+6
+00:00:29,320 --> 00:00:35,520
+Libraries and archives have seen the same pattern, from the British Library to Toronto Public Library.
+
+7
+00:00:35,870 --> 00:00:40,240
+In Korea, a fire destroyed government files that had no external backup.
+
+8
+00:00:40,740 --> 00:00:45,160
+The StopRansomware Guide from the American security agencies is clear.
+
+9
+00:00:45,510 --> 00:00:49,480
+Keep offline backups of critical data, and test them regularly.
+
+10
+00:00:49,980 --> 00:00:55,850
+Processed microfilm in a vault is on no network, so it cannot be encrypted remotely.
+
+11
+00:00:56,200 --> 00:01:02,420
+The US National Archives requires film to ISO 18901, rated LE-500, for permanent records.
+
+12
+00:01:02,770 --> 00:01:09,620
+It does not stop data theft, but if every server failed tomorrow, you could still read the record.
+
+13
+00:01:10,120 --> 00:01:16,400
+Classify your permanent records, keep digital for access, and write a preservation copy to film.
+
+14
+00:01:16,750 --> 00:01:19,700
+Request a quote at micrographicsdata.com.
