@@ -700,15 +700,23 @@
       "om_status": "done",
       "om_video_url": "https://www.youtube.com/watch?v=Dr_017vK1FI",
       "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
-      "metafield": "done"
+      "metafield": "done",
+      "captions": "done",
+      "vertical": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "micrographics-data-blogposts",
       "article": "office-move-records-scan-store-shred-singapore",
       "published": "2026-12-14",
       "tier": 0,
-      "video_url": null
+      "video_url": "https://www.youtube.com/watch?v=3f2G22AsS8w",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=3f2G22AsS8w",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done",
+      "captions": "done",
+      "vertical": "done"
     }
   ]
 }
