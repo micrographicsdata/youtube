@@ -617,7 +617,8 @@
       "om_video_url": "https://www.youtube.com/watch?v=ImztZFxc2qg",
       "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
       "captions": "done",
-      "metafield": "done"
+      "metafield": "done",
+      "vertical": "done"
     },
     {
       "status": "done",
@@ -631,7 +632,8 @@
       "om_video_url": "https://www.youtube.com/watch?v=nePtbgLx54g",
       "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
       "captions": "done",
-      "metafield": "done"
+      "metafield": "done",
+      "vertical": "done"
     },
     {
       "status": "done",
@@ -645,7 +647,8 @@
       "om_video_url": "https://www.youtube.com/watch?v=6EOs9FInHhk",
       "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
       "captions": "done",
-      "metafield": "done"
+      "metafield": "done",
+      "vertical": "done"
     },
     {
       "status": "done",
@@ -658,7 +661,9 @@
       "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)",
       "om_video_url": "https://www.youtube.com/watch?v=Mvmzq2PSPNo",
       "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
-      "metafield": "done"
+      "metafield": "done",
+      "captions": "done",
+      "vertical": "done"
     },
     {
       "status": "done",
@@ -671,7 +676,9 @@
       "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)",
       "om_video_url": "https://www.youtube.com/watch?v=1-JRsWTSWpg",
       "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
-      "metafield": "done"
+      "metafield": "done",
+      "captions": "done",
+      "vertical": "done"
     },
     {
       "status": "covered",
@@ -684,12 +691,16 @@
       "metafield": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "airbench-dust-fume-extraction",
       "article": "downdraft-bench-fume-hood-on-tool-extraction",
       "published": "2026-12-14",
       "tier": 0,
-      "video_url": null
+      "video_url": "https://www.youtube.com/watch?v=Dr_017vK1FI",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=Dr_017vK1FI",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done"
     },
     {
       "status": "pending",
