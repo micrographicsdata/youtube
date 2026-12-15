@@ -13,3 +13,4 @@ Each row's narrated replacement is already public. In YouTube Studio → Content
 | 2026-12-04 | Vinegar Syndrome: Is Your Acetate Microfilm at Risk? | https://www.youtube.com/watch?v=P7CDZH3q2Js | Unlisted 2026-12-07 |
 | 2026-12-04 | PDPA Archiving Singapore: How Long Can You Keep Personal Data? | https://www.youtube.com/watch?v=JOK3Q788dI8 | Unlisted 2026-12-07 |
 | 2026-12-04 | Ransomware-Proof Archival Storage: Where Offline Microfilm Fits | https://www.youtube.com/watch?v=jqJqTZ2CZOI | Unlisted 2026-12-07 |
+| 2026-12-15 | What Does an LE-500 Rating Mean for Archival Microfilm? | https://www.youtube.com/watch?v=Ew6iRlC4hA4 | Unlisted 2026-12-15 |

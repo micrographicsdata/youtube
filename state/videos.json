@@ -165,7 +165,13 @@
       "published": "2026-10-12",
       "tier": 2,
       "video_url": "https://www.youtube.com/watch?v=Ew6iRlC4hA4",
-      "slideshow_url": "https://www.youtube.com/watch?v=Ew6iRlC4hA4"
+      "slideshow_url": "https://www.youtube.com/watch?v=Ew6iRlC4hA4",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=C1gZpt-AROw",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done",
+      "captions": "done",
+      "unlisted": "done"
     },
     {
       "status": "done",

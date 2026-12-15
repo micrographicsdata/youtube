@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:04,300
+What separates a consumer film scanner from an archival one?
+
+2
+00:00:04,650 --> 00:00:07,730
+A consumer scanner handles a few frames at a time.
+
+3
+00:00:08,080 --> 00:00:12,700
+An archival microfilm scanner digitises whole rolls, at a fixed resolution.
+
+4
+00:00:13,200 --> 00:00:17,490
+A consumer scanner is built for slides and short negative strips.
+
+5
+00:00:17,840 --> 00:00:22,800
+You feed and crop each frame by hand, and settings can vary between frames.
+
+6
+00:00:23,300 --> 00:00:29,070
+An archival scanner moves roll film with motorised transport and tension control.
+
+7
+00:00:29,420 --> 00:00:36,250
+It detects, straightens and crops each frame, then outputs indexed files, ready for text search.
+
+8
+00:00:36,750 --> 00:00:38,760
+Resolution works differently too.
+
+9
+00:00:39,110 --> 00:00:47,840
+Microfilm is digitised at a fixed resolution, so the original document's scale is lost, unless the reduction ratio is recorded in the metadata.
+
+10
+00:00:48,340 --> 00:00:52,720
+For a few frames of family research, a consumer scanner is enough.
+
+11
+00:00:53,070 --> 00:00:59,300
+For whole collections, evidence or fragile film, use an archival scanner or a scanning bureau.
+
+12
+00:00:59,800 --> 00:01:03,820
+And keep the film after scanning, if it is in good condition.
+
+13
+00:01:04,170 --> 00:01:07,130
+Request a quote at micrographicsdata.com.
