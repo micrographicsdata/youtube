@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:03,460
+Which AirBench extraction bench do you need?
+
+2
+00:00:03,810 --> 00:00:06,080
+Start with what you are extracting.
+
+3
+00:00:06,430 --> 00:00:11,490
+The filter class, not the bench body, decides what a bench can safely capture.
+
+4
+00:00:11,990 --> 00:00:15,000
+A downdraught bench is local exhaust ventilation.
+
+5
+00:00:15,350 --> 00:00:22,610
+A fan draws air down through a perforated work surface and a replaceable filter, capturing dust or fume at the source.
+
+6
+00:00:23,110 --> 00:00:28,620
+For dust, class A covers non-sparking dusts such as aluminium and plastics.
+
+7
+00:00:28,970 --> 00:00:33,370
+Class B covers very fine dusts, including conservation work.
+
+8
+00:00:33,720 --> 00:00:38,350
+Class L adds HEPA filtration, and class C handles light sparks.
+
+9
+00:00:38,850 --> 00:00:43,170
+For fume, class E captures low-volume solvent and adhesive vapours.
+
+10
+00:00:43,520 --> 00:00:48,410
+Class S is for smoke and fume from soldering, brazing and conservation work.
+
+11
+00:00:48,910 --> 00:00:54,510
+Bench bodies differ by access and loading, with knee-space models for seated work.
+
+12
+00:00:54,860 --> 00:00:59,770
+In Singapore, local exhaust ventilation falls under the standard SS 658.
+
+13
+00:01:00,270 --> 00:01:04,770
+Tell us what you are extracting, and we will match a model and filter class.
+
+14
+00:01:05,120 --> 00:01:07,780
+Request a quote at micrographicsdata.com.
