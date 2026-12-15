@@ -123,6 +123,13 @@ On a 1080×1920 video, TikTok covers the bottom from about **y 1450** (long desc
 column covers **x > 920** from y 850 to 1700. Captions, CTA, URL and branding must sit above y 1450 and left of x 900.
 For an OpenMontage vertical render, put the caption block's top at about y 1050 (margins 90 left, 190 right).
 
+**Vertical cut helper (added 15 Dec 2026).** After `render`, write `projects\<article>\vertical.json`
+(`{"kicker", "title", "points": [{"sections": ["s2"], "head", "sub"}, ...]}`, 3-4 points covering the middle sections in order,
+optional `"keep"` list to trim to 60-90 s) and run `& $py C:\Users\User\mgd-youtube\openmontage\om_vertical.py <article>`.
+It reuses the narration, renders 1080x1920, writes `videos\<article>\vertical.mp4` under 9.5 MB and prints a check image
+(`projects\<article>\review\vertical-check.png`) with both TikTok zones in red: look at it. Run one render at a time: with several
+renders in parallel the HyperFrames availability check times out and Chrome stops responding.
+
 1. **Check.** Grab 3 frames (one caption scene, one mid, the end card) and draw both zones:
    `ffmpeg -i in.mp4 -vf "select='eq(n\,180)+eq(n\,600)+eq(n\,N_END)',drawbox=y=1450:w=iw:h=ih-1450:color=red@0.35:t=fill,drawbox=x=920:y=850:w=160:h=850:color=red@0.35:t=fill,scale=360:-1,tile=3x1" -frames:v 1 check.png`
    and look at it. Nothing branded or captioned may be inside the red.

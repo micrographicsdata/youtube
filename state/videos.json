@@ -183,13 +183,13 @@
       "unlisted": "done"
     },
     {
-      "status": "skipped",
+      "status": "pending",
       "blog": "microfilm",
       "article": "vinegar-syndrome-microfilm-archive-rescue",
       "published": "2026-09-29",
       "tier": 2,
       "video_url": null,
-      "note": "Overlaps the acetate-risk video; article makes claims not safe to repeat (single-source supplier, international shipping, unverified review figures). Needs Kelvin's review before any video."
+      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
     },
     {
       "status": "done",
@@ -233,31 +233,31 @@
       "unlisted": "done"
     },
     {
-      "status": "skipped",
+      "status": "pending",
       "blog": "microfilm",
       "article": "microfilm-chemistry-supply-crisis-2026",
       "published": "2026-09-07",
       "tier": 2,
       "video_url": null,
-      "note": "Article says MD manufactures chemistry, names the discontinued maker and pushes ordering urgency. Needs Kelvin's review before any video."
+      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
     },
     {
-      "status": "skipped",
+      "status": "pending",
       "blog": "microfilm",
       "article": "global-microfilm-scanner-market-2035",
       "published": "2026-09-14",
       "tier": 2,
       "video_url": null,
-      "note": "Unattributed market-share and CAGR figures, plus 'ships internationally' claims. Needs Kelvin's review before any video."
+      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
     },
     {
-      "status": "skipped",
+      "status": "pending",
       "blog": "microfilm",
       "article": "silver-price-surge-microfilm-cost-2026",
       "published": "2026-09-21",
       "tier": 2,
       "video_url": null,
-      "note": "Article says Micrographics Data manufactures film, implies bulk/forward-order urgency and gives unsourced cost claims. Needs Kelvin's review before any video."
+      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
     },
     {
       "status": "skipped",
@@ -604,65 +604,100 @@
       "note": "Made in weekly-content project; uploaded directly in Studio 7 Dec 2026"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "microfilm",
       "article": "ransomware-archives-hybrid-microfilm-backup",
       "published": "2026-12-08",
       "tier": 0,
-      "video_url": null,
-      "om_status": "rendered",
+      "video_url": "https://www.youtube.com/watch?v=ImztZFxc2qg",
+      "om_status": "done",
       "om_metricool_id": "463284124",
       "om_scheduled_for": "2026-12-11T09:21 Asia/Singapore",
-      "metricool_error": "2026-12-11 post 463284124: Metricool account limit"
+      "metricool_error": "2026-12-11 post 463284124: Metricool account limit",
+      "om_video_url": "https://www.youtube.com/watch?v=ImztZFxc2qg",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "captions": "done",
+      "metafield": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "ecn-2-vs-c-41-film-processing",
       "published": "2026-12-09",
       "tier": 0,
-      "video_url": null,
-      "om_status": "rendered",
-      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)"
+      "video_url": "https://www.youtube.com/watch?v=nePtbgLx54g",
+      "om_status": "done",
+      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)",
+      "om_video_url": "https://www.youtube.com/watch?v=nePtbgLx54g",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "captions": "done",
+      "metafield": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "remjet-removal-ecn-2-film",
       "published": "2026-12-09",
       "tier": 0,
-      "video_url": null,
-      "om_status": "rendered",
-      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)"
+      "video_url": "https://www.youtube.com/watch?v=6EOs9FInHhk",
+      "om_status": "done",
+      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)",
+      "om_video_url": "https://www.youtube.com/watch?v=6EOs9FInHhk",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "captions": "done",
+      "metafield": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "ecn-2-film-lab-equipment-checklist",
       "published": "2026-12-09",
       "tier": 0,
-      "video_url": null,
-      "om_status": "rendered",
-      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)"
+      "video_url": "https://www.youtube.com/watch?v=Mvmzq2PSPNo",
+      "om_status": "done",
+      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)",
+      "om_video_url": "https://www.youtube.com/watch?v=Mvmzq2PSPNo",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "ecn-2-processor-quotation-request",
       "published": "2026-12-09",
       "tier": 0,
-      "video_url": null,
-      "om_status": "rendered",
-      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)"
+      "video_url": "https://www.youtube.com/watch?v=1-JRsWTSWpg",
+      "om_status": "done",
+      "metricool_error": "2026-12-11 not posted: Metricool account limit (test post 463284124 failed)",
+      "om_video_url": "https://www.youtube.com/watch?v=1-JRsWTSWpg",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done"
     },
     {
-      "status": "pending",
+      "status": "covered",
       "blog": "microfilm",
       "article": "kodak-returns-microfilm-hybrid-archives",
       "published": "2026-12-10",
       "tier": 0,
-      "video_url": null,
-      "note": "2026-12-11 run: not built. Topic centres on a film maker (owner rule: no maker or competitor names), and a separate video of this article from the weekly-content pipeline is already in Metricool (post 461088306, failed: account limit). Needs Kelvin's decision."
+      "video_url": "https://www.youtube.com/watch?v=VCTunADRczM",
+      "note": "Covered by the weekly-content video already public on the channel since 10 Dec 2026 (VCTunADRczM); video field set 15 Dec 2026. Not rebuilt here.",
+      "metafield": "done"
+    },
+    {
+      "status": "pending",
+      "blog": "airbench-dust-fume-extraction",
+      "article": "downdraft-bench-fume-hood-on-tool-extraction",
+      "published": "2026-12-14",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "micrographics-data-blogposts",
+      "article": "office-move-records-scan-store-shred-singapore",
+      "published": "2026-12-14",
+      "tier": 0,
+      "video_url": null
     }
   ]
 }
