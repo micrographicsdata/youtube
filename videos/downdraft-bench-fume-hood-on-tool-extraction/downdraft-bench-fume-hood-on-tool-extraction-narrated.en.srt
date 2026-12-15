@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:02,890
+Which extraction suits your bench work?
+
+2
+00:00:03,240 --> 00:00:13,520
+Choose a downdraught bench for small, low-energy tasks worked flat, a fume hood where the task can be partly enclosed, and on-tool extraction where a hand tool makes the dust.
+
+3
+00:00:14,020 --> 00:00:17,890
+In Singapore, all three are local exhaust ventilation.
+
+4
+00:00:18,240 --> 00:00:28,330
+Workplace safety regulations require it to remove contaminants at the source, and the standard SS 658 covers design, testing and maintenance.
+
+5
+00:00:28,830 --> 00:00:33,070
+A downdraught bench draws air down through a perforated work surface.
+
+6
+00:00:33,420 --> 00:00:40,600
+It keeps the work open, and suits small parts and flat work, but not large, energetic processes such as disc cutting.
+
+7
+00:00:41,100 --> 00:00:46,370
+A fume hood partly encloses the task, and enclosures are more effective than open hoods.
+
+8
+00:00:46,720 --> 00:00:51,580
+On-tool extraction captures at the tip of the tool, but is difficult to retrofit.
+
+9
+00:00:52,080 --> 00:00:55,310
+Start with the most enclosing option the task allows.
+
+10
+00:00:55,660 --> 00:01:00,470
+Check what is released, the size of the work, and how energetic the process is.
+
+11
+00:01:00,820 --> 00:01:03,500
+A risk assessment should confirm the choice.
+
+12
+00:01:04,000 --> 00:01:08,960
+Micrographics Data is the sole authorised distributor of AirBench in Singapore.
+
+13
+00:01:09,310 --> 00:01:12,130
+Request a quote at micrographicsdata.com.
