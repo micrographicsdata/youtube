@@ -319,12 +319,17 @@
       "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "airbench-dust-fume-extraction",
       "article": "airbench-downdraught-extraction-bench-guide",
       "published": "2026-10-09",
       "tier": 3,
-      "video_url": null
+      "video_url": "https://www.youtube.com/watch?v=uQmwhfiaE1s",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=uQmwhfiaE1s",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done",
+      "captions": "done"
     },
     {
       "status": "pending",
