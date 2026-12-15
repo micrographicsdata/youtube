@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:06,420
+An LE-500 rating means archival microfilm is expected to remain usable for 500 years.
+
+2
+00:00:06,770 --> 00:00:08,830
+LE stands for life expectancy.
+
+3
+00:00:09,180 --> 00:00:13,290
+But the rating holds only when three conditions are all met.
+
+4
+00:00:13,790 --> 00:00:14,980
+First, the film.
+
+5
+00:00:15,330 --> 00:00:21,110
+It must be a silver-gelatin emulsion on a polyester base that meets ISO 18901.
+
+6
+00:00:21,460 --> 00:00:24,050
+Acetate-base film does not qualify.
+
+7
+00:00:24,550 --> 00:00:26,080
+Second, the processing.
+
+8
+00:00:26,430 --> 00:00:35,010
+Fixer residue must stay below the limits in ISO 18917, checked with the methylene blue test, or the image will degrade over time.
+
+9
+00:00:35,510 --> 00:00:36,910
+Third, the storage.
+
+10
+00:00:37,260 --> 00:00:45,090
+ISO 18911 calls for a cool, stable temperature, controlled humidity and clean air, in archival enclosures.
+
+11
+00:00:45,440 --> 00:00:49,650
+If any one condition fails, the rating no longer applies.
+
+12
+00:00:50,150 --> 00:01:02,070
+In a tender, ask for the film's specification sheet, methylene blue results for each processing batch, the storage conditions, and resolution and density readings on each roll.
+
+13
+00:01:02,570 --> 00:01:07,030
+Micrographics Data supplies LE-500 rated microfilm from Singapore.
+
+14
+00:01:07,380 --> 00:01:10,420
+Request a quote at micrographicsdata.com.
