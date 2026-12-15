@@ -204,7 +204,11 @@
       "published": "2026-10-12",
       "tier": 2,
       "video_url": "https://www.youtube.com/watch?v=VWNH5VsHUyQ",
-      "slideshow_url": "https://www.youtube.com/watch?v=VWNH5VsHUyQ"
+      "slideshow_url": "https://www.youtube.com/watch?v=VWNH5VsHUyQ",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=10SeAvdc3JM",
+      "om_published": "2026-12-15 via YouTube Studio (Metricool account limit)",
+      "metafield": "done"
     },
     {
       "status": "done",
@@ -282,7 +286,8 @@
       "tier": 3,
       "video_url": "https://www.youtube.com/watch?v=-ObfFxzikCQ",
       "scheduled_for": "2026-11-06T09:25 Asia/Singapore",
-      "slideshow_url": "https://www.youtube.com/watch?v=-ObfFxzikCQ"
+      "slideshow_url": "https://www.youtube.com/watch?v=-ObfFxzikCQ",
+      "note": "15 Dec 2026: scenes, metadata-narrated.md and vertical.json are written; render and package were queued in the background when the run hit its usage limit. Check projects/heritage-archive-digitisation-singapore/renders/final.mp4 before re-rendering, then upload, caption, set video field and unlist the slideshow."
     },
     {
       "status": "done",
