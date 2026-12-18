@@ -747,12 +747,15 @@
       "vertical": "done"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "microfilm",
       "article": "kodak-microfilm-availability-2027",
       "published": "2026-12-17",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "scheduled",
+      "om_metricool_id": "473802339",
+      "om_scheduled_for": "2026-12-18T09:42 Asia/Singapore"
     }
   ]
 }
