@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:08,720
+A dependency risk exists when someone else owns your critical infrastructure, and can restrict or withdraw access on its own decision.
+
+2
+00:00:09,070 --> 00:00:10,280
+No attack is needed.
+
+3
+00:00:10,780 --> 00:00:20,210
+In October 2026, Ukrainian officials reported that a satellite internet provider restricted military terminals overnight, without warning.
+
+4
+00:00:20,560 --> 00:00:22,610
+The cause remains unconfirmed.
+
+5
+00:00:23,110 --> 00:00:25,240
+It is not only a wartime problem.
+
+6
+00:00:25,590 --> 00:00:32,930
+A 2026 Open Rights Group report describes the same risk in peacetime, from legal compulsion to suspended services.
+
+7
+00:00:33,430 --> 00:00:36,770
+An institution can lose three kinds of control.
+
+8
+00:00:37,120 --> 00:00:40,460
+Access control, when a vendor cuts the service.
+
+9
+00:00:40,810 --> 00:00:44,570
+Legal control, when a foreign law compels disclosure.
+
+10
+00:00:44,920 --> 00:00:49,330
+And decision control, when a vendor's AI decides what is kept.
+
+11
+00:00:49,830 --> 00:00:54,530
+A record is dependency-proof if losing the vendor changes nothing.
+
+12
+00:00:54,880 --> 00:01:00,940
+Microfilm made to ISO 18901 is rated LE-500, and needs only light and a lens to read.
+
+13
+00:01:01,440 --> 00:01:06,270
+Keep digital for daily access, and film as the preservation layer underneath.
+
+14
+00:01:06,620 --> 00:01:09,440
+Request a quote at micrographicsdata.com.

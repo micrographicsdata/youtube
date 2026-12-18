@@ -16,3 +16,4 @@ Each row's narrated replacement is already public. In YouTube Studio → Content
 | 2026-12-15 | What Does an LE-500 Rating Mean for Archival Microfilm? | https://www.youtube.com/watch?v=Ew6iRlC4hA4 | Unlisted 2026-12-15 |
 | 2026-12-15 | Consumer vs Archival Microfilm Scanners: What's the Difference? | https://www.youtube.com/watch?v=VWNH5VsHUyQ | Unlisted 2026-12-15 |
 | 2026-12-15 | Digitising Singapore's Institutional Heritage Archives | https://www.youtube.com/watch?v=-ObfFxzikCQ | Unlisted 2026-12-15 |
+| 2026-12-18 | Dependency-Proof Archives: When a Foreign Vendor Holds the Switch | https://www.youtube.com/watch?v=vKaMvGeCrqU | Unlisted 2026-12-18 |
