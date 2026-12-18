@@ -138,3 +138,19 @@ renders in parallel the HyperFrames availability check times out and Chrome stop
    frame's own corner, so it fades with the video:
    `ffmpeg -i in.mp4 -filter_complex "[0:v]split=2[a][b];[a]crop=8:8:8:1820,scale=1080:1920:flags=neighbor[bg];[b]scale=886:-2:flags=lanczos[fg];[bg][fg]overlay=60:40,format=yuv420p[v]" -map "[v]" -map 0:a -c:v libx264 -crf 18 -preset slow -c:a copy -movflags +faststart out.mp4`
    This moved the Post-Quantum captions from y 1395–1560 to y 1183–1319. Re-check with step 1. If the source project is available, re-render instead.
+
+## Studio upload when Metricool is at its limit (click path proven 18 Dec 2026)
+
+1. Compressed copy under 9.5 MB: `ffmpeg -i <narrated.mp4> -c:v libx264 -crf 25 -preset medium -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart projects\_uploads\<article>-narrated.mp4`.
+2. Open `https://studio.youtube.com/channel/UCyHSOix7_kCIH4gk0Esm50Q/videos/upload?d=ud` (opens the Upload dialog), `find` "file-input", `file_upload` the copy.
+3. Fill fields with `javascript_tool`, not key-by-key typing (a typed description stalls the page): focus the box, then
+   `document.execCommand('selectAll')` and `document.execCommand('insertText', false, text)` for `#title-textarea #textbox` and
+   `#description-textarea #textbox`; click `tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]`, `#toggle-button` (Show more), then
+   `[name="VIDEO_HAS_ALTERED_CONTENT_YES"]`; insert the comma-separated tags into `#tags-container #text-input` and press Return.
+   Category is already Education and language English (United Kingdom). The video id is the youtu.be link in the dialog.
+4. Next three times, click `tp-yt-paper-radio-button[name="PUBLIC"]`, check "Checks complete. No issues found.", then Publish.
+5. Chapters in the description must each last at least 10 seconds or YouTube ignores them all: use the list `package` prints
+   (`chapters-narrated.txt`, which already merges short ones) plus the final "Request a quote" line.
+6. The PC cannot render and drive Chrome at full speed together. While a render runs, lower its priority
+   (`Get-Process chrome-headless-shell,ffmpeg | % { $_.PriorityClass = 'BelowNormal' }`) before using Chrome, and never start an ffmpeg
+   compress just as a render or vertical cut starts: the HyperFrames check then times out ("doctor timed out after 20s") and that step is skipped.
