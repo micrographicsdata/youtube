@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:04,150
+How long must Singapore employers keep employee records?
+
+2
+00:00:04,500 --> 00:00:08,880
+Under the Employment Act, the latest two years for current employees.
+
+3
+00:00:09,230 --> 00:00:13,860
+For ex-employees, the last two years, kept for one year after they leave.
+
+4
+00:00:14,360 --> 00:00:16,300
+Payroll sits under longer rules.
+
+5
+00:00:16,650 --> 00:00:23,060
+IRAS and ACRA both set a five-year minimum, so most employers keep salary records for at least five years.
+
+6
+00:00:23,560 --> 00:00:27,520
+The Ministry of Manpower accepts records in soft or hard copy.
+
+7
+00:00:27,870 --> 00:00:34,200
+Scanned records meet the requirement, if they are complete, legible and can be produced on request.
+
+8
+00:00:34,700 --> 00:00:37,270
+Keeping records too long is also a risk.
+
+9
+00:00:37,620 --> 00:00:39,550
+The PDPA sets no fixed period.
+
+10
+00:00:39,900 --> 00:00:45,740
+You must stop keeping personal data once the purpose, and any legal or business need, ends.
+
+11
+00:00:46,240 --> 00:00:48,330
+So write a retention schedule.
+
+12
+00:00:48,680 --> 00:00:57,090
+List record types, assign the longest minimum, set a trigger date, choose the format, and dispose securely with a record.
+
+13
+00:00:57,590 --> 00:01:01,730
+Micrographics Data scans and indexes HR files in Singapore.
+
+14
+00:01:02,080 --> 00:01:05,230
+Request a quote at micrographicsdata.com.

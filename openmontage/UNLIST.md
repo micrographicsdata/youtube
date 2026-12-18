@@ -17,3 +17,5 @@ Each row's narrated replacement is already public. In YouTube Studio → Content
 | 2026-12-15 | Consumer vs Archival Microfilm Scanners: What's the Difference? | https://www.youtube.com/watch?v=VWNH5VsHUyQ | Unlisted 2026-12-15 |
 | 2026-12-15 | Digitising Singapore's Institutional Heritage Archives | https://www.youtube.com/watch?v=-ObfFxzikCQ | Unlisted 2026-12-15 |
 | 2026-12-18 | Dependency-Proof Archives: When a Foreign Vendor Holds the Switch | https://www.youtube.com/watch?v=vKaMvGeCrqU | Unlisted 2026-12-18 |
+| 2026-12-18 | How Long to Keep Employee Records in Singapore (2026) | https://www.youtube.com/watch?v=8x7_dIW1jIE | Unlisted 2026-12-18 |
+| 2026-12-18 | Why Cyber Insurers Now Want Offline Backups (and Microfilm) | https://www.youtube.com/watch?v=sTiASZgzXuk | Unlisted 2026-12-18 |

@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:09,560
+In 2026, a cyber insurance underwriter wants to see backups that are offline or immutable, with a documented restore test.
+
+2
+00:00:09,910 --> 00:00:13,430
+A backup that merely exists is no longer enough.
+
+3
+00:00:13,930 --> 00:00:15,400
+The reason is ransomware.
+
+4
+00:00:15,750 --> 00:00:21,500
+It seeks out and encrypts any backup it can reach, so a connected backup offers little protection.
+
+5
+00:00:22,000 --> 00:00:31,790
+Carriers commonly expect encrypted backups held offline or in immutable form, credentials isolated from production, and a restore test within the last 90 days.
+
+6
+00:00:32,290 --> 00:00:34,370
+Regulation points the same way.
+
+7
+00:00:34,720 --> 00:00:42,690
+The European Union's NIS2 Directive expects organisations to prove they can restore operations quickly after an attack.
+
+8
+00:00:43,190 --> 00:00:46,220
+Archival microfilm is offline by construction.
+
+9
+00:00:46,570 --> 00:00:51,180
+It has no network interface, nothing to configure, and no credentials.
+
+10
+00:00:51,530 --> 00:00:54,100
+Reading it needs only light and a lens.
+
+11
+00:00:54,600 --> 00:00:58,060
+Film does not replace your operational backups.
+
+12
+00:00:58,410 --> 00:01:03,570
+It is the long-horizon layer underneath, rated LE-500 under ISO 18901.
+
+13
+00:01:04,070 --> 00:01:09,430
+Micrographics Data supplies film, chemistry and archive writers from Singapore.
+
+14
+00:01:09,780 --> 00:01:12,830
+Request a quote at micrographicsdata.com.

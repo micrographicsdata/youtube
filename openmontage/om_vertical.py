@@ -164,7 +164,7 @@ def main(pid):
     <div id="j-fill" class="fill"></div>
     <div id="j-brand" class="abs">MICROGRAPHICS DATA</div><div id="j-rule" class="abs"></div>
     <h2 id="j-cta" class="abs">Request a Quote</h2>
-    <div id="j-sub" class="abs">{esc(S["cta_sub"])}</div>
+    <div id="j-sub" class="abs">{esc(V.get("cta_sub") or S["cta_sub"])}</div>
     <div id="j-url" class="abs">micrographicsdata.com</div>
     <div id="j-tel" class="abs">+65 6472 7255 &nbsp;·&nbsp; Singapore, since 1989</div>
   </section>

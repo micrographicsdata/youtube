@@ -125,7 +125,8 @@ For an OpenMontage vertical render, put the caption block's top at about y 1050 
 
 **Vertical cut helper (added 15 Dec 2026).** After `render`, write `projects\<article>\vertical.json`
 (`{"kicker", "title", "points": [{"sections": ["s2"], "head", "sub"}, ...]}`, 3-4 points covering the middle sections in order,
-optional `"keep"` list to trim to 60-90 s) and run `& $py C:\Users\User\mgd-youtube\openmontage\om_vertical.py <article>`.
+optional `"keep"` list to trim to 60-90 s, optional `"cta_sub"` to shorten the end-card line: keep it to two lines, about 55 characters, or its
+third line hides behind the URL button) and run `& $py C:\Users\User\mgd-youtube\openmontage\om_vertical.py <article>`.
 It reuses the narration, renders 1080x1920, writes `videos\<article>\vertical.mp4` under 9.5 MB and prints a check image
 (`projects\<article>\review\vertical-check.png`) with both TikTok zones in red: look at it. Run one render at a time: with several
 renders in parallel the HyperFrames availability check times out and Chrome stops responding.
