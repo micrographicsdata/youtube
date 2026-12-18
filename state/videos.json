@@ -745,6 +745,14 @@
       "metafield": "done",
       "captions": "done",
       "vertical": "done"
+    },
+    {
+      "status": "pending",
+      "blog": "microfilm",
+      "article": "kodak-microfilm-availability-2027",
+      "published": "2026-12-17",
+      "tier": 0,
+      "video_url": null
     }
   ]
 }
