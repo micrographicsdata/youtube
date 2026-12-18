@@ -1,0 +1,59 @@
+1
+00:00:00,600 --> 00:00:02,590
+Is analogue film really growing?
+
+2
+00:00:02,940 --> 00:00:06,790
+Two published market reports say yes, but at different speeds.
+
+3
+00:00:07,140 --> 00:00:11,620
+Film cameras are forecast to grow more than twice as fast as film stock.
+
+4
+00:00:12,120 --> 00:00:18,460
+Verified Market Research forecasts the film camera market growing at about 4.1 per cent a year.
+
+5
+00:00:18,810 --> 00:00:23,810
+Market Growth Reports puts photographic film at about 1.86 per cent a year.
+
+6
+00:00:24,310 --> 00:00:27,390
+That gap is about timing, not a contradiction.
+
+7
+00:00:27,740 --> 00:00:29,350
+A camera is bought once.
+
+8
+00:00:29,700 --> 00:00:36,860
+Film is bought again and again, so new shooters show up in camera figures first, and in film figures later.
+
+9
+00:00:37,360 --> 00:00:40,790
+The film figure also mixes still and motion picture stock.
+
+10
+00:00:41,140 --> 00:00:46,590
+For cinema demand, Kodak's quarterly results are a closer guide than the aggregate forecast.
+
+11
+00:00:47,090 --> 00:00:52,940
+For labs, that points to planning ECN-2 capacity as multi-year infrastructure.
+
+12
+00:00:53,290 --> 00:00:58,840
+ECN-PRO PLUS handles remjet stock, and ECN-PRO3 handles remjet-free stock.
+
+13
+00:00:59,340 --> 00:01:02,510
+Both estimates are directional, not precise.
+
+14
+00:01:02,860 --> 00:01:06,760
+Micrographics Data makes both processors in Singapore.
+
+15
+00:01:07,110 --> 00:01:10,350
+Request a quote at micrographicsdata.com.

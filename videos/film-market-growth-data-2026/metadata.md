@@ -18,10 +18,9 @@ Read the full article: https://www.micrographicsdata.com/blogs/kodak-motion-film
 
 Chapters:
 0:00 Is film really growing?
-0:12 The two numbers
+0:11 The two numbers
 0:24 A timing gap
-0:37 Cinema film is tracked separately
-0:47 What it means for labs
+0:37 Cinema film, and what it means for labs
 0:59 Request a quote
 
 Sources: Verified Market Research, "Film Cameras Market Size And Forecast"; Market Growth Reports, "Photographic Film Market"; Eastman Kodak Company, quarterly results (investor.kodak.com).

@@ -374,12 +374,18 @@
       "vertical": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "film-market-growth-data-2026",
       "published": "2026-09-29",
       "tier": 3,
-      "video_url": null
+      "video_url": "https://www.youtube.com/watch?v=Lje0m4l6dxY",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=Lje0m4l6dxY",
+      "om_published": "2026-12-18 via YouTube Studio (Metricool account limit)",
+      "captions": "done",
+      "metafield": "done",
+      "vertical": "done"
     },
     {
       "status": "done",
