@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:03,120
+Does your scanned data leave Singapore?
+
+2
+00:00:03,470 --> 00:00:08,120
+Under the PDPA, your organisation stays accountable for it when it does.
+
+3
+00:00:08,620 --> 00:00:16,520
+The Transfer Limitation Obligation requires overseas recipients to protect personal data to a standard comparable to the PDPA.
+
+4
+00:00:16,870 --> 00:00:20,890
+That applies to a cloud provider and to a scanning bureau alike.
+
+5
+00:00:21,390 --> 00:00:30,200
+New regulations took effect on 2 March 2026, and the Commission's April guide recognises two certifications: Global CBPR and PRP.
+
+6
+00:00:30,550 --> 00:00:35,670
+They join contracts and Binding Corporate Rules as ways to show protection.
+
+7
+00:00:36,170 --> 00:00:43,210
+Transfers are easy to miss: an offshore scanning bureau, an overseas cloud, or an OCR or AI engine hosted abroad.
+
+8
+00:00:43,560 --> 00:00:48,230
+Even if the files come back to Singapore, that routing is still a transfer.
+
+9
+00:00:48,730 --> 00:00:55,320
+Ask your vendor where each step happens, which subcontractors are involved, and for evidence in writing.
+
+10
+00:00:55,670 --> 00:00:57,760
+A verbal assurance is not enough.
+
+11
+00:00:58,260 --> 00:01:05,030
+With Micrographics Data, scanning, OCR, quality control and storage all take place in Singapore.
+
+12
+00:01:05,380 --> 00:01:08,270
+There is no overseas recipient to assess.
+
+13
+00:01:08,770 --> 00:01:11,630
+Request a quote at micrographicsdata.com.
