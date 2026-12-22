@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:08,220
+An air-gapped archive keeps at least one copy of your records where no network, and so no ransomware, can reach it.
+
+2
+00:00:08,570 --> 00:00:12,410
+For permanent records, microfilm is a proven offline copy.
+
+3
+00:00:12,910 --> 00:00:18,850
+The UK National Cyber Security Centre advises never having all your backups connected at once.
+
+4
+00:00:19,200 --> 00:00:22,490
+Keep three copies, on two devices, with one offsite.
+
+5
+00:00:22,990 --> 00:00:30,600
+Singapore's Cyber Security Agency reported 165 ransomware cases in 2025, up from 159 the year before.
+
+6
+00:00:30,950 --> 00:00:38,480
+Archives are not spared: the British Library's review of its own attack describes destroyed servers.
+
+7
+00:00:38,980 --> 00:00:43,680
+A processed roll in a vault cannot be encrypted or edited remotely.
+
+8
+00:00:44,030 --> 00:00:50,900
+It is read with light and magnification, and ISO 18901 rates polyester silver-gelatin film LE-500.
+
+9
+00:00:51,250 --> 00:00:54,820
+No software licence or server is needed to read it.
+
+10
+00:00:55,320 --> 00:00:57,080
+Film is not a fast restore.
+
+11
+00:00:57,430 --> 00:01:04,880
+Keep offline backups for live systems, digital copies for access, and film as your fallback for permanent records.
+
+12
+00:01:05,230 --> 00:01:08,430
+Ideally, store that film away from the main site.
+
+13
+00:01:08,930 --> 00:01:11,340
+Plan an offline copy of your records.
+
+14
+00:01:11,690 --> 00:01:14,620
+Request a quote at micrographicsdata.com.
