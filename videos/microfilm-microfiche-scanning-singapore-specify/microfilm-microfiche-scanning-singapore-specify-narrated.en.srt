@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:04,060
+Converting microfilm or microfiche to searchable PDF?
+
+2
+00:00:04,410 --> 00:00:10,680
+Write the specification first, because the quality of old film often limits what you can search.
+
+3
+00:00:11,180 --> 00:00:15,360
+List your reel sizes, fiche, film generation and condition.
+
+4
+00:00:15,710 --> 00:00:19,530
+Flag any reel that smells of vinegar, curls or sticks.
+
+5
+00:00:19,880 --> 00:00:25,830
+Where a duplicate negative exists, scan that, and keep the camera master in storage.
+
+6
+00:00:26,330 --> 00:00:29,010
+State the bit depth and resolution.
+
+7
+00:00:29,360 --> 00:00:36,170
+The Library of Congress newspaper programme specifies 8-bit greyscale, at 300 to 400 dpi.
+
+8
+00:00:36,520 --> 00:00:40,270
+Ask for a master image file and a searchable PDF.
+
+9
+00:00:40,770 --> 00:00:45,090
+Agree how files are indexed: by reel, by document or by field.
+
+10
+00:00:45,440 --> 00:00:48,500
+Then run a sample OCR test on your own film.
+
+11
+00:00:49,000 --> 00:00:58,320
+Micrographics Data scans and stores these projects in Singapore, with GPS-tracked collection, and every image is checked by a second operator.
+
+12
+00:00:58,670 --> 00:01:02,220
+Ask any provider to scan a sample of your reels first.
+
+13
+00:01:02,720 --> 00:01:04,930
+Have reels or fiche to convert?
+
+14
+00:01:05,280 --> 00:01:08,480
+Request a quote at micrographicsdata.com.
