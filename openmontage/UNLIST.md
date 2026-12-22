@@ -19,3 +19,5 @@ Each row's narrated replacement is already public. In YouTube Studio → Content
 | 2026-12-18 | Dependency-Proof Archives: When a Foreign Vendor Holds the Switch | https://www.youtube.com/watch?v=vKaMvGeCrqU | Unlisted 2026-12-18 |
 | 2026-12-18 | How Long to Keep Employee Records in Singapore (2026) | https://www.youtube.com/watch?v=8x7_dIW1jIE | Unlisted 2026-12-18 |
 | 2026-12-18 | Why Cyber Insurers Now Want Offline Backups (and Microfilm) | https://www.youtube.com/watch?v=sTiASZgzXuk | Unlisted 2026-12-18 |
+| 2026-12-22 | PDPA Cross-Border Rules 2026: Outsourced Scanning | https://www.youtube.com/watch?v=6AzEUFfmsVc | Unlisted 2026-12-22 |
+| 2026-12-22 | Why ECN-2 Film Lab Costs Are Rising in 2026 | https://www.youtube.com/watch?v=N45ifuTZyoM | Unlisted 2026-12-22 |
