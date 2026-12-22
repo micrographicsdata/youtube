@@ -1,0 +1,47 @@
+1
+00:00:00,600 --> 00:00:02,800
+Why are ECN-2 lab costs rising?
+
+2
+00:00:03,150 --> 00:00:09,540
+Silver hit record highs in late 2025, and photographic chemistry supply is under pressure.
+
+3
+00:00:10,040 --> 00:00:17,430
+Film is built on silver halide, so a higher silver price feeds through to film stock and, over time, to lab costs.
+
+4
+00:00:17,780 --> 00:00:22,190
+Film labs do not drive the silver price, but they are exposed to it.
+
+5
+00:00:22,690 --> 00:00:29,970
+Key chemistry inputs come from few producers and countries, so developer, bleach and fixer can be harder to replace.
+
+6
+00:00:30,470 --> 00:00:32,670
+No lab can move the silver price.
+
+7
+00:00:33,020 --> 00:00:37,030
+It can control how much of each run becomes usable negative.
+
+8
+00:00:37,380 --> 00:00:41,790
+A reject run or a mistimed dump now wastes a more expensive input.
+
+9
+00:00:42,290 --> 00:00:51,760
+Hold the developer at 41.1 degrees Celsius, keep agitation and replenishment consistent, and order chemistry against a planned calendar.
+
+10
+00:00:52,260 --> 00:00:58,800
+Micrographics Data builds the ECN-PRO PLUS for remjet stocks, and the ECN-PRO3 for remjet-free stocks.
+
+11
+00:00:59,150 --> 00:01:04,030
+Both are set up for the process, with temperature control and replenishment.
+
+12
+00:01:04,530 --> 00:01:07,470
+Request a quote at micrographicsdata.com.
