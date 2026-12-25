@@ -307,13 +307,20 @@
       "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "microfilm",
       "article": "silver-price-surge-microfilm-cost-2026",
       "published": "2026-09-21",
       "tier": 2,
       "video_url": null,
-      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
+      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections",
+      "om_status": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=uu1kks3XYnw",
+      "om_published": "2026-12-25 via YouTube Studio (Metricool account limit)",
+      "om_metricool_id": "485041572",
+      "vertical": "done",
+      "captions": "done",
+      "metafield": "done"
     },
     {
       "status": "skipped",
@@ -602,7 +609,8 @@
       "om_metricool_id": "453444653",
       "om_scheduled_for": "2026-12-04T09:27 Asia/Singapore",
       "om_video_url": "https://www.youtube.com/watch?v=6NJT4f5uv8k",
-      "captions": "done"
+      "captions": "done",
+      "vertical": "done"
     },
     {
       "status": "done",
@@ -615,7 +623,8 @@
       "om_metricool_id": "453444700",
       "om_scheduled_for": "2026-12-04T09:42 Asia/Singapore",
       "om_video_url": "https://www.youtube.com/watch?v=Z5hzpAYvLjw",
-      "captions": "done"
+      "captions": "done",
+      "vertical": "held by creative review: questions 2 and 4, drawn objects too flat"
     },
     {
       "status": "done",
