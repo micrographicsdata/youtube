@@ -298,13 +298,16 @@
       "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "microfilm",
       "article": "global-microfilm-scanner-market-2035",
       "published": "2026-09-14",
       "tier": 2,
       "video_url": null,
-      "note": "Hold lifted 28 Dec 2026: Kelvin confirmed ST ViewScan is a line Micrographics Data distributes, not a competitor. The video must skip any market-size figure that can't be traced to a readable source. (Earlier hold lifted 14 Dec 2026 after Kelvin-approved corrections.)"
+      "note": "Hold lifted 28 Dec 2026: Kelvin confirmed ST ViewScan is a line Micrographics Data distributes, not a competitor. The video must skip any market-size figure that can't be traced to a readable source. (Earlier hold lifted 14 Dec 2026 after Kelvin-approved corrections.)",
+      "om_status": "done",
+      "om_video_url": "https://youtu.be/k3AHorOE2sI",
+      "captions": "done"
     },
     {
       "status": "scheduled-public",
