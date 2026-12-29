@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,930
+How do you look after a microfilm reader-scanner?
+
+2
+00:00:03,460 --> 00:00:07,960
+Cover it when idle, keep the glass, lens and film path clean,
+
+3
+00:00:08,180 --> 00:00:09,990
+and hold film by its edges.
+
+4
+00:00:10,490 --> 00:00:11,640
+Switch off first.
+
+5
+00:00:12,270 --> 00:00:15,660
+Wipe the glass flats with a soft, lint-free cloth,
+
+6
+00:00:15,940 --> 00:00:17,700
+and follow the user guide for your model.
+
+7
+00:00:18,280 --> 00:00:21,650
+Put lens cleaner on the tissue, never on the lens.
+
+8
+00:00:22,150 --> 00:00:23,830
+Film scratches easily.
+
+9
+00:00:24,270 --> 00:00:29,150
+Hold it by the edges or leader, with clean dry hands or new nitrile gloves.
+
+10
+00:00:29,650 --> 00:00:33,120
+Check reels before loading, and do not pull film tight.
+
+11
+00:00:33,620 --> 00:00:40,120
+Most image faults come from dust, dirty glass, settings, loading, or the film itself.
+
+12
+00:00:40,740 --> 00:00:44,240
+If just one reel is soft, suspect the film.
+
+13
+00:00:44,740 --> 00:00:46,780
+Is a mark on the film or the scanner?
+
+14
+00:00:47,380 --> 00:00:49,000
+Advance a few frames.
+
+15
+00:00:49,600 --> 00:00:52,580
+If it stays put, clean the glass and lens.
+
+16
+00:00:53,190 --> 00:00:55,960
+If it moves with the picture, it is on the film.
+
+17
+00:00:56,460 --> 00:01:00,630
+If a fault stays after cleaning, or new scratches appear on film,
+
+18
+00:01:00,980 --> 00:01:04,510
+stop using it on valuable reels and arrange a service check.
+
+19
+00:01:05,010 --> 00:01:08,030
+Request a quote at micrographicsdata.com.

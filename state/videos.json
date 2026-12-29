@@ -304,7 +304,7 @@
       "published": "2026-09-14",
       "tier": 2,
       "video_url": null,
-      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
+      "note": "Hold lifted 28 Dec 2026: Kelvin confirmed ST ViewScan is a line Micrographics Data distributes, not a competitor. The video must skip any market-size figure that can't be traced to a readable source. (Earlier hold lifted 14 Dec 2026 after Kelvin-approved corrections.)"
     },
     {
       "status": "scheduled-public",
@@ -323,13 +323,13 @@
       "metafield": "done"
     },
     {
-      "status": "skipped",
+      "status": "pending",
       "blog": "micrographics-data-blogposts",
       "article": "st-viewscan-5-vs-scanpro-3500",
       "published": "2026-09-14",
       "tier": 2,
       "video_url": null,
-      "note": "Head-to-head comparison naming a third-party scanner brand; Kelvin to confirm whether it counts as a competitor before any video."
+      "note": "Hold lifted 28 Dec 2026: Kelvin confirmed ST ViewScan is a line Micrographics Data distributes, not a competitor. Describe both scanners fairly, with no superlatives. Use only specifications from a readable manufacturer source. ViewScan: sole distributor in South East Asia, including Singapore. ScanPro 3500 warranty: limited 1-year factory warranty."
     },
     {
       "status": "done",
@@ -409,13 +409,14 @@
       "article": "film-market-growth-data-2026",
       "published": "2026-09-29",
       "tier": 3,
-      "video_url": "https://www.youtube.com/watch?v=Lje0m4l6dxY",
+      "video_url": "https://www.youtube.com/watch?v=-Tpme2NjGr4",
       "om_status": "done",
-      "om_video_url": "https://www.youtube.com/watch?v=Lje0m4l6dxY",
-      "om_published": "2026-12-18 via YouTube Studio (Metricool account limit)",
+      "om_video_url": "https://www.youtube.com/watch?v=-Tpme2NjGr4",
+      "om_published": "2026-12-28 via YouTube Studio (Kelvin approved, 28 Dec 2026)",
       "captions": "done",
-      "metafield": "done",
-      "vertical": "done"
+      "metafield": "set by the thread, 28 Dec",
+      "vertical": "done",
+      "note": "Corrected video -Tpme2NjGr4 replaced Lje0m4l6dxY on 28 Dec 2026. The old one is private and must not be put back: it uses market figures that failed a source check."
     },
     {
       "status": "done",
@@ -875,6 +876,54 @@
       "captions": "done",
       "metafield": "done",
       "om_published": "2026-12-22 via YouTube Studio (Metricool account limit)"
+    },
+    {
+      "status": "pending",
+      "blog": "book-document-scanners",
+      "article": "microfilm-reader-scanner-care-troubleshooting",
+      "published": "2026-12-28",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "airbench-dust-fume-extraction",
+      "article": "conservation-studio-mould-dust-extraction",
+      "published": "2026-12-28",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "kodak-motion-film-ecn2-processor",
+      "article": "ecn2-chemistry-mixing-storage-replenishment",
+      "published": "2026-12-28",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "microfilm",
+      "article": "microfiche-vs-roll-microfilm-guide",
+      "published": "2026-12-28",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "heritage-cultural-archiving",
+      "article": "nitrogen-anoxia-treatment-planning-collections",
+      "published": "2026-12-28",
+      "tier": 0,
+      "video_url": null
+    },
+    {
+      "status": "pending",
+      "blog": "micrographics-data-blogposts",
+      "article": "prepare-files-document-scanning-singapore",
+      "published": "2026-12-28",
+      "tier": 0,
+      "video_url": null
     }
   ]
 }
