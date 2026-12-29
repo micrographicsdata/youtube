@@ -900,12 +900,15 @@
       "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "kodak-motion-film-ecn2-processor",
       "article": "ecn2-chemistry-mixing-storage-replenishment",
       "published": "2026-12-28",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "done",
+      "om_video_url": "https://youtu.be/KUs_Ac4nTS0",
+      "captions": "done"
     },
     {
       "status": "pending",
