@@ -1,0 +1,67 @@
+1
+00:00:00,600 --> 00:00:03,140
+How do you keep ECN-2 chemistry consistent?
+
+2
+00:00:03,710 --> 00:00:09,530
+Mix in process order, keep air off the developer, and record every batch.
+
+3
+00:00:10,030 --> 00:00:12,440
+Mix solutions in the order the process uses them.
+
+4
+00:00:12,930 --> 00:00:17,880
+Rinse the tank and pump first, because traces of bleach or fixer can damage developer.
+
+5
+00:00:18,380 --> 00:00:20,500
+In a tank, use a tight floating lid.
+
+6
+00:00:21,020 --> 00:00:24,420
+In bottles, keep developer full and airtight.
+
+7
+00:00:24,970 --> 00:00:28,740
+Kodak's limit for developer replenisher is up to 2 weeks under a floating cover.
+
+8
+00:00:29,340 --> 00:00:34,390
+Up to 1 week in an open tank, at 21 to 24 degrees Celsius.
+
+9
+00:00:34,890 --> 00:00:37,120
+Replenish according to the film you process.
+
+10
+00:00:37,670 --> 00:00:40,050
+Kodak's starting rate for developer replenisher is
+
+11
+00:00:40,150 --> 00:00:43,820
+900 millilitres per 100 feet of 35 millimetre film.
+
+12
+00:00:44,330 --> 00:00:47,030
+Then adjust for carryover and standing time.
+
+13
+00:00:47,530 --> 00:00:51,360
+Wear goggles, an apron and nitrile gloves to mix,
+
+14
+00:00:51,460 --> 00:00:55,520
+ventilate the room, and read each safety data sheet.
+
+15
+00:00:56,020 --> 00:00:59,740
+Micrographics Data makes the ECN-PRO PLUS for remjet film,
+
+16
+00:01:00,070 --> 00:01:02,800
+and the ECN-PRO3 for remjet-free film.
+
+17
+00:01:03,300 --> 00:01:06,220
+Request a quote at micrographicsdata.com.
