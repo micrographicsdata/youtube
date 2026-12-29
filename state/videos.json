@@ -878,20 +878,26 @@
       "om_published": "2026-12-22 via YouTube Studio (Metricool account limit)"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "book-document-scanners",
       "article": "microfilm-reader-scanner-care-troubleshooting",
       "published": "2026-12-28",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "done",
+      "om_video_url": "https://youtu.be/RX6RxC_2CT0",
+      "captions": "done"
     },
     {
-      "status": "pending",
+      "status": "scheduled-public",
       "blog": "airbench-dust-fume-extraction",
       "article": "conservation-studio-mould-dust-extraction",
       "published": "2026-12-28",
       "tier": 0,
-      "video_url": null
+      "video_url": null,
+      "om_status": "done",
+      "om_video_url": "https://youtu.be/ktNwT7kMdQI",
+      "captions": "done"
     },
     {
       "status": "pending",
