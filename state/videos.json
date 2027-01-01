@@ -289,13 +289,20 @@
       "unlisted": "done"
     },
     {
-      "status": "pending",
+      "status": "done",
       "blog": "microfilm",
       "article": "microfilm-chemistry-supply-crisis-2026",
       "published": "2026-09-07",
       "tier": 2,
       "video_url": null,
-      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections"
+      "note": "hold lifted 14 Dec 2026 after Kelvin-approved corrections",
+      "om_status": "done",
+      "om_metricool_id": "497222035",
+      "vertical": "done",
+      "om_video_url": "https://www.youtube.com/watch?v=m3Oo99Cila8",
+      "captions": "done",
+      "metafield": "done",
+      "om_published": "2027-01-01 via YouTube Studio (Metricool post 497222035 failed: YouTube daily upload quota)"
     },
     {
       "status": "scheduled-public",
