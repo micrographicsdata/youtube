@@ -25,7 +25,7 @@ Version 1, approved by Kelvin on 2 Nov 2026. These rules override any skill, tem
 - Never present PSG, EDG or MRA as current. Never say scanning is "pre-approved", and never state a grant percentage or amount.
 - KRYSTAL DMS is retired. Report any mention of it. DocuWare is an active partner brand.
 - ECN-PRO3 replaced ECN-PRO2. Point every PRO2 mention or link to ECN-PRO3. The PRO2 product is a draft and its page is a 404.
-- ECN-PRO PLUS replaced ECN-PRO on 20 Nov 2026 (same remjet ECN-2 machine, upgraded). Always say "ECN-PRO PLUS" in narration, captions, titles, descriptions and tags; never plain "ECN-PRO". Link /products/ecn-pro-plus-ecn2-remjet-film-processor. Give dwell time only as 30 s to 4 min.
+- ECN-PRO PLUS replaced ECN-PRO on 20 Nov 2026 (same remjet ECN-2 machine, upgraded). Always say "ECN-PRO PLUS" in narration, captions, titles, descriptions and tags; never plain "ECN-PRO". Link /products/ecn-pro-plus-ecn2-remjet-film-processor. Give developer dwell time only as "minimum 3 minutes"; never say 30 s to 4 min (Samuel Ong, engineering, 1 Jan 2027: the 30 s was an error).
 - micrographicsdataonline.com is retired. Use www.micrographicsdata.com, and use relative links inside Shopify.
 
 ## 5. Who makes what
